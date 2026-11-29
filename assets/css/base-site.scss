@@ -618,9 +618,42 @@ body.sidebar-open {
     border-radius: 6px;
 }
 
+/* Open Source cards: the whole card is a link, its title turns green on hover */
+.contribution {
+    display: block;
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    transition: border-color 0.2s ease;
+}
+
+.contribution:hover {
+    border-color: var(--muted);
+}
+
+.contribution h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+    transition: color 0.2s ease;
+}
+
+.contribution:hover h3 {
+    color: var(--accent);
+}
+
+.contribution small {
+    display: block;
+    color: var(--accent);
+}
+
 @media (max-width: 768px) {
     .company-logo {
         width: 150px;
+    }
+
+    .contribution {
+        padding: 1rem;
     }
 }
 
@@ -656,7 +689,7 @@ body.sidebar-open {
 }
 
 
-/* 7. TIMELINE - _includes/timeline-item.html and Open Source cards -------- */
+/* 7. TIMELINE - _includes/timeline-item.html ------------------------------ */
 .timeline {
     position: relative;
     padding-left: 2rem;
@@ -722,15 +755,6 @@ body.sidebar-open {
     display: block;
     margin-bottom: 0.625rem;
     color: var(--muted);
-}
-
-/* Open Source cards are links: green description, title turns green on hover */
-.timeline-content a small {
-    color: var(--accent);
-}
-
-.timeline-content a:hover h3 {
-    color: var(--accent);
 }
 
 /* "Learn More" */
@@ -1101,46 +1125,7 @@ a.page-link:hover {
 }
 
 
-/* 11. PAGE LOADER - _includes/loader.html --------------------------------- */
-#loader {
-    position: fixed;
-    inset: 0;
-    z-index: 1000;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    background: var(--bg);
-}
-
-.dot {
-    width: 10px;
-    height: 10px;
-    margin: 0 5px;
-    border-radius: 50%;
-    background-color: var(--text);
-    animation: dot-jump 1s infinite;
-}
-
-.dot:nth-child(2) {
-    animation-delay: 0.1s;
-}
-
-.dot:nth-child(3) {
-    animation-delay: 0.2s;
-}
-
-.dot:nth-child(4) {
-    animation-delay: 0.3s;
-}
-
-@keyframes dot-jump {
-    50% {
-        transform: translateY(-20px);
-    }
-}
-
-
-/* 12. SCROLLBAR (Chrome, Edge, Safari) ------------------------------------ */
+/* 11. SCROLLBAR (Chrome, Edge, Safari) ------------------------------------ */
 ::-webkit-scrollbar {
     width: 8px;
 }

@@ -140,8 +140,6 @@ DEPENDENCIES
   jekyll-paginate-v2
   jekyll-seo-tag
   jekyll-sitemap
-  logger
-  webrick
 
 BUNDLED WITH
   4.0.9
