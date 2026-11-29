@@ -212,7 +212,7 @@ title: ""
           </a>
           <iframe src="https://github.com/sponsors/{{ site.github }}/button" height="32" width="114" loading="lazy" class="sponsor-frame" title="Sponsor {{ site.github }}">
           </iframe>
-          <a href="https://github.com/pulls?q=is%3Apr+author%3A{{ site.github }}+is%3Amerged" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub"
+          <a href="https://github.com/pulls?q=is%3Apr+author%3A{{ site.github }}+is%3Amerged" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="All merged pull requests"
             title="Show All Contributes">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <circle cx="18" cy="18" r="3"></circle>
@@ -226,21 +226,12 @@ title: ""
     </div>
 
     <!-- Contribution cards -->
-    <div class="row mt-5">
+    <div class="contribution-grid">
       {% for contribution in site.data.contributions %}
-      <div class="col-lg-6">
-        <div class="timeline">
-          <div class="timeline-item">
-            <div class="timeline-year">. . . . . . . . . . . .</div>
-            <div class="timeline-content">
-              <a href="https://github.com/{{ contribution.repo }}/pulls?q=is%3Apr+is%3A{{ contribution.state }}+author%3A{{ site.github }}">
-                <h3>{{ contribution.name }}</h3>
-                <small>{{ contribution.description }}</small>
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
+      <a class="contribution" href="https://github.com/{{ contribution.repo }}/pulls?q=is%3Apr+is%3A{{ contribution.state }}+author%3A{{ site.github }}">
+        <h3>{{ contribution.name }}</h3>
+        <small>{{ contribution.description }}</small>
+      </a>
       {% endfor %}
     </div>
   </div>

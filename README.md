@@ -12,7 +12,7 @@ This repository contains the source code for my personal portfolio website. The 
 > 2. **Update Configuration**
 >   Modify the following files with your own information:
 >   - `_config.yml` - Site title, description, social links
->   - `_includes/head.html` - Google Analytics ID or remove the tracking code
+>   - `_config.yml` - Google Analytics ID (`google_analytics`), or remove it to disable tracking
 >   - `assets/images/` - Replace personal images
 >   - `_data/*.yml` - Replace Experience and Open Source Contributes
 > 3. **Publish Only After Customization**
@@ -26,7 +26,7 @@ This repository contains the source code for my personal portfolio website. The 
 - Project showcase and open source contribution tracking
 - SEO optimized via `jekyll-seo-tag` and `jekyll-sitemap` (canonical URLs, Open Graph, sitemap.xml)
 - Fast loading with optimized (WebP, lazy-loaded) assets and CDN Subresource Integrity
-- CI quality gate (Jekyll build + HTML-Proofer link/image/script checks) on every branch and PR
+- CI quality gate (Jekyll build + HTML-Proofer link/image/script checks) on every pull request
 
 ## Technology Stack
 
@@ -57,7 +57,6 @@ kagancansit.github.io/
 │   ├── timeline-item.html    # Experience/education timeline entry
 │   ├── pagination-nav.html   # Blog pagination controls
 │   ├── social-links.html     # Social/contact links
-│   ├── loader.html           # Page loading overlay
 │   └── icons/                # Inline SVG icon partials
 ├── _layouts/                 # Page templates
 │   ├── default.html          # Base layout
@@ -65,7 +64,7 @@ kagancansit.github.io/
 ├── _posts/                   # Blog posts (Markdown)
 ├── assets/
 │   ├── css/                  # Stylesheets (Sass)
-│   ├── js/                   # JavaScript
+│   ├── js/                   # JavaScript (theme toggle, mobile menu)
 │   └── images/               # Media files (WebP)
 ├── index.html                # Homepage
 ├── blog.html                 # Paginated blog archive (/blog/)
@@ -136,7 +135,6 @@ _posts/YYYY-MM-DD-post-slug.md
 ## Acknowledgments
 
 - Base template derived from [Marvel Template](https://www.free-css.com/free-css-templates/page270/marvel)
-- Icons by [Font Awesome](https://fontawesome.com/)
 - Illustrations by [Freepik](https://www.freepik.com/)
 
 ## Contributing

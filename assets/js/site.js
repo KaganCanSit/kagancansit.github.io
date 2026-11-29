@@ -1,4 +1,4 @@
-// Theme toggle, mobile menu and page loader.
+// Theme toggle and mobile menu.
 // window.applyTheme is defined in _layouts/default.html so the saved theme
 // is applied before the first paint.
 
@@ -39,9 +39,4 @@ document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('.sidebar-link').forEach((link) => {
     link.addEventListener('click', () => setMenuOpen(false));
   });
-});
-
-// Hide the loading screen once all images and fonts have loaded.
-window.addEventListener('load', () => {
-  document.getElementById('loader')?.remove();
 });

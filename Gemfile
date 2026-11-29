@@ -1,11 +1,6 @@
 source "https://rubygems.org"
 
 gem "jekyll", "~> 4.4.1"
-gem "logger"
-
-group :development do
-  gem "webrick"
-end
 
 group :test do
   gem "html-proofer"

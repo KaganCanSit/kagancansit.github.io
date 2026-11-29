@@ -27,12 +27,12 @@ sass:
   style: compressed
   sourcemap: never # If require CSS debug remove this
 
-# Exclude from build
+# Exclude from build (Jekyll already excludes Gemfile, Gemfile.lock,
+# node_modules and vendor/ by default)
 exclude:
-  - Gemfile
-  - Gemfile.lock
-  - node_modules
   - README.md
+  - LICENSE
+  - NOTICE
   - notes.md # Notes for me
 
 # Default front matter
