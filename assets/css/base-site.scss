@@ -44,7 +44,7 @@ $latin-ext: "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+
 
     /* Colors - light theme. Text colors keep >= 4.5:1 contrast (WCAG AA). */
     --bg: #faf8f5;             /* warm off-white page background */
-    --surface: #f1ede6;        /* cards, code, quotes */
+    --surface: #f1ede6;        /* cards, panels, code, quotes */
     --border: #e3ddd3;
     --text: #2a2826;
     --heading: #141312;
@@ -295,8 +295,8 @@ pre code {
     border-top: 1px solid var(--border);
 }
 
-/* Text column + side column (photo, second list) on large screens, stacked
-   on phones. */
+/* Text column + side column (photo, panel, second list) on large screens,
+   stacked on phones. */
 .split {
     display: grid;
     gap: 3rem;
@@ -598,7 +598,7 @@ body.sidebar-open {
     color: var(--heading);
 }
 
-/* Text links with an arrow: GitHub, LinkedIn, Email (also on the 404 page) */
+/* Underlined text links in the intro and on the 404 page */
 .hero-links {
     display: flex;
     flex-wrap: wrap;
@@ -612,7 +612,7 @@ body.sidebar-open {
     border-bottom: 1px solid currentColor;
 }
 
-/* About: photo with a thin offset frame */
+/* About: photo with rounded corners */
 .portrait {
     display: block;
     width: 100%;
@@ -769,7 +769,7 @@ body.sidebar-open {
 }
 
 
-/* 8. EXPERIENCE / EDUCATION ENTRIES - _includes/timeline-item.html -------- */
+/* 8. EXPERIENCE / EDUCATION ENTRIES - _includes/entry.html ---------------- */
 .entry {
     padding: 1.25rem 0;
     border-top: 1px solid var(--border);

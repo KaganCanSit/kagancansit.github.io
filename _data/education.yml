@@ -1,5 +1,5 @@
 # Education shown in the "Education" column on the homepage.
-# Rendered by _includes/timeline-item.html — newest entry first.
+# Rendered by _includes/entry.html — newest entry first.
 - title: "Software Engineering"
   org: "Manisa Celal Bayar University"
   period: "September 2020 - June 2023"

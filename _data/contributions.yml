@@ -2,6 +2,8 @@
 # count (highest first). Each card links to the PRs authored by site.github
 # on that repository: https://github.com/<repo>/pulls filtered by <state>.
 # state is "merged" unless noted otherwise.
+# The number of entries is shown in the Open Source summary ("13 projects")
+# and in the intro panel ("+10 more"), so adding an entry updates both.
 - name: "Botan"
   repo: "randombit/botan"
   state: "merged"

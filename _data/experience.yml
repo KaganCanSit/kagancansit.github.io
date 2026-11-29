@@ -1,5 +1,5 @@
 # Work experience shown in the "Experience" column on the homepage.
-# Rendered by _includes/timeline-item.html — newest entry first.
+# Rendered by _includes/entry.html — newest entry first.
 - title: "Software Engineer"
   org: "TÜBİTAK BİLGEM - UEKAE"
   period: "June 2023 - Present"

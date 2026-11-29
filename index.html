@@ -4,7 +4,7 @@ title: ""
 ---
 
 <!--
-  Homepage. Every part follows the same pattern:
+  Homepage. Each part is built from the same pieces:
 
     <section class="full-screen">   at least one screen tall, content centered
       <div class="container">       page width
@@ -32,7 +32,8 @@ title: ""
       </p>
     </div>
 
-    <!-- At a glance: facts from the About, Goals and Open Source text -->
+    <!-- At a glance. "Current focus" replaces the former Goals section; the
+         "+N more" count comes from _data/contributions.yml. -->
     {% assign more = site.data.contributions.size | minus: 3 %}
     <dl class="glance">
       <div><dt>Domain</dt><dd>Modern C++ · Linux · Cryptography</dd></div>
@@ -79,13 +80,13 @@ title: ""
       <div>
         <h2>Experience</h2>
         {% for entry in site.data.experience %}
-        {% include timeline-item.html item=entry %}
+        {% include entry.html item=entry %}
         {% endfor %}
       </div>
       <div>
         <h2>Education</h2>
         {% for entry in site.data.education %}
-        {% include timeline-item.html item=entry %}
+        {% include entry.html item=entry %}
         {% endfor %}
       </div>
     </div>
