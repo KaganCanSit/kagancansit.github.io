@@ -226,14 +226,12 @@ title: ""
     </div>
 
     <!-- Contribution cards -->
-    <div class="row mt-5">
+    <div class="contribution-grid">
       {% for contribution in site.data.contributions %}
-      <div class="col-lg-6">
-        <a class="contribution" href="https://github.com/{{ contribution.repo }}/pulls?q=is%3Apr+is%3A{{ contribution.state }}+author%3A{{ site.github }}">
-          <h3>{{ contribution.name }}</h3>
-          <small>{{ contribution.description }}</small>
-        </a>
-      </div>
+      <a class="contribution" href="https://github.com/{{ contribution.repo }}/pulls?q=is%3Apr+is%3A{{ contribution.state }}+author%3A{{ site.github }}">
+        <h3>{{ contribution.name }}</h3>
+        <small>{{ contribution.description }}</small>
+      </a>
       {% endfor %}
     </div>
   </div>

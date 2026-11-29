@@ -618,10 +618,26 @@ body.sidebar-open {
     border-radius: 6px;
 }
 
-/* Open Source cards: the whole card is a link, its title turns green on hover */
+/* Open Source cards: every card has the same width and height (the tallest
+   card sets the row height). The whole card is a link, its title turns green
+   on hover. */
+.contribution-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-auto-rows: 1fr;
+    gap: 1.5rem;
+    margin-top: 3rem;
+}
+
+/* Two columns from the same width as Bootstrap's col-lg-* */
+@media (min-width: 992px) {
+    .contribution-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
 .contribution {
     display: block;
-    margin-bottom: 2rem;
     padding: 1.5rem;
     border: 1px solid var(--border);
     border-radius: 12px;

@@ -135,7 +135,6 @@ _posts/YYYY-MM-DD-post-slug.md
 ## Acknowledgments
 
 - Base template derived from [Marvel Template](https://www.free-css.com/free-css-templates/page270/marvel)
-- Icons by [Font Awesome](https://fontawesome.com/)
 - Illustrations by [Freepik](https://www.freepik.com/)
 
 ## Contributing
