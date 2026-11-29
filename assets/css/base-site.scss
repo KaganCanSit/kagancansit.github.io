@@ -57,7 +57,8 @@ $latin-ext: "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+
     --font-mono: 'JetBrains Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
 
     /* Sizes */
-    --radius: 4px;             /* corners of images and cards */
+    --radius: 12px;            /* corners of cards, code and panels */
+    --radius-image: 16px;      /* corners of photos and post images */
     --gutter: 1.25rem;         /* empty space at the left/right page edge */
     --content-max: 1120px;     /* page width on large screens */
     --header-height: 4rem;     /* height of the sticky menu bar */
@@ -563,6 +564,40 @@ body.sidebar-open {
     margin-bottom: 1.5rem;
 }
 
+/* "At a glance" panel next to the intro: label / value rows */
+.glance {
+    padding: 0.5rem 1.5rem;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+
+.glance > div {
+    padding: 0.875rem 0;
+}
+
+.glance > div + div {
+    border-top: 1px solid var(--border);
+}
+
+.glance dt,
+.grid-note {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.glance dt {
+    margin-bottom: 0.125rem;
+}
+
+.glance dd {
+    font-size: 0.9375rem;
+    color: var(--heading);
+}
+
 /* Text links with an arrow: GitHub, LinkedIn, Email (also on the 404 page) */
 .hero-links {
     display: flex;
@@ -583,21 +618,38 @@ body.sidebar-open {
     width: 100%;
     max-width: 340px;
     margin-inline: auto;
-    border-radius: var(--radius);
-    outline: 1px solid var(--border);
-    outline-offset: 10px;
+    border-radius: var(--radius-image);
 }
 
-/* Small company logo under the "Experience" heading: separate images for
-   the light and dark theme */
+/* "Companies" block, centered under Experience | Education. Separate logo
+   images for the light and dark theme. */
+.companies {
+    margin-top: 3rem;
+    padding-top: 2.5rem;
+    border-top: 1px solid var(--border);
+    text-align: center;
+}
+
 .company-link {
-    display: inline-block;
-    margin-bottom: 1.5rem;
+    display: inline-flex;
+    transition: transform 0.3s ease;
 }
 
+.company-link:hover {
+    transform: translateY(-4px);
+}
+
+/* Fixed width keeps the logo's space reserved before the image loads. */
 .company-logo {
-    width: 96px;
+    width: 200px;
+    max-width: 100%;
     height: auto;
+}
+
+@media (max-width: 767.98px) {
+    .company-logo {
+        width: 150px;
+    }
 }
 
 .dark-logo,
@@ -637,19 +689,53 @@ body.sidebar-open {
     }
 }
 
-.hint {
-    font-size: 0.9375rem;
-    font-style: italic;
-    color: var(--muted);
-}
-
 .sponsor-frame {
     border-radius: 6px;
 }
 
+/* Section heading with a link on the right (Blog: "All posts") */
+.section-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 1rem 2rem;
+}
+
+.section-head .section-intro {
+    margin-bottom: 0;
+}
+
 .more-link {
-    margin: 2rem 0 0;
     font-weight: 600;
+    white-space: nowrap;
+    border-bottom: 1px solid currentColor;
+}
+
+/* Open Source: contribution count next to the introduction */
+.oss-summary {
+    padding: 2rem;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+
+.oss-summary__count {
+    margin: 0;
+    font-size: clamp(3.5rem, 2.5rem + 4vw, 5rem);
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.04em;
+    color: var(--accent);
+}
+
+.oss-summary__label {
+    margin: 0.75rem 0 1.5rem;
+    color: var(--muted);
+}
+
+.grid-note {
+    margin: 3rem 0 0;
 }
 
 
@@ -757,7 +843,7 @@ body.sidebar-open {
     grid-template-columns: minmax(0, 1fr);
     grid-auto-rows: 1fr;
     gap: 1.25rem;
-    margin-top: 3rem;
+    margin-top: 1rem;
 }
 
 @media (min-width: 992px) {
@@ -767,7 +853,8 @@ body.sidebar-open {
 }
 
 .contribution {
-    display: block;
+    display: flex;
+    flex-direction: column;
     padding: 1.5rem;
     color: var(--text);
     background-color: var(--surface);
@@ -803,9 +890,17 @@ body.sidebar-open {
 }
 
 .contribution p {
-    margin: 0;
+    margin: 0 0 1rem;
     font-size: 0.9375rem;
     color: var(--muted);
+}
+
+/* Pushed to the bottom, so it lines up across cards of equal height */
+.contribution__cta {
+    margin-top: auto;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--accent);
 }
 
 
@@ -839,8 +934,7 @@ body.sidebar-open {
     width: 100%;
     aspect-ratio: 16 / 9;
     object-fit: cover;
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
+    border-radius: var(--radius-image);
     transition: opacity 0.3s ease;
 }
 
@@ -871,6 +965,27 @@ body.sidebar-open {
 
 .blog-page {
     padding-block: 4rem 6rem;
+}
+
+/* /blog/ introduction: heading and first sentence on the left, the rest
+   of the text on the right (stacked on phones) */
+.blog-intro .lead {
+    margin-bottom: 0;
+}
+
+@media (min-width: 992px) {
+    .blog-intro.split {
+        grid-template-columns: 5fr 7fr;
+        align-items: end;
+    }
+}
+
+.blog-intro__text p {
+    color: var(--muted);
+}
+
+.blog-intro__text p:last-child {
+    margin-bottom: 0;
 }
 
 /* Page numbers - _includes/pagination-nav.html (shown after 9 posts) */
@@ -940,8 +1055,7 @@ a.page-link:hover {
     height: auto;
     max-height: 560px;
     object-fit: cover;
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
+    border-radius: var(--radius-image);
     margin-bottom: clamp(2.5rem, 2rem + 2vw, 4rem);
 }
 
@@ -997,7 +1111,7 @@ a.page-link:hover {
 .article-content img {
     display: block;
     margin: 2rem auto;
-    border-radius: var(--radius);
+    border-radius: var(--radius-image);
 }
 
 /* 16:9 video embed in posts: <div class="video-embed"><iframe ...></div> */
@@ -1088,6 +1202,39 @@ a.page-link:hover {
 
 .footer-text {
     max-width: 40rem;
+}
+
+/* Labeled contact links: label on the left, link on the right */
+.contact-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.contact-list li {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem 0;
+    border-top: 1px solid var(--border);
+}
+
+.contact-list li:last-child {
+    border-bottom: 1px solid var(--border);
+}
+
+.contact-list span {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+    padding-top: 0.2rem;
+}
+
+.contact-list a {
+    font-weight: 600;
+    text-decoration: none;
 }
 
 .copyright-text {

@@ -17,22 +17,34 @@ title: ""
 
 <!-- Intro -->
 <section class="full-screen hero">
-  <div class="container">
-    <p class="eyebrow">00 / Software Engineer</p>
-    <h1>{{ site.title }}</h1>
-    <p class="lead">
-      I build security-critical server software in modern C++ on Linux — cryptography,
-      code review and the low-level details that make systems correct.
-    </p>
-    <p class="hero-links">
-      <a href="https://github.com/{{ site.github }}" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
-      <a href="https://www.linkedin.com/in/{{ site.linkedin }}/" target="_blank" rel="noopener noreferrer">LinkedIn &#8599;</a>
-      <a href="mailto:{{ site.email }}">Email &#8599;</a>
-    </p>
+  <div class="container split">
+    <div>
+      <p class="eyebrow">00 / Software Engineer</p>
+      <h1>{{ site.title }}</h1>
+      <p class="lead">
+        I build security-critical server software in modern C++ on Linux — cryptography,
+        code review and the low-level details that make systems correct.
+      </p>
+      <p class="hero-links">
+        <a href="https://github.com/{{ site.github }}" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+        <a href="https://www.linkedin.com/in/{{ site.linkedin }}/" target="_blank" rel="noopener noreferrer">LinkedIn &#8599;</a>
+        <a href="mailto:{{ site.email }}">Email &#8599;</a>
+      </p>
+    </div>
+
+    <!-- At a glance: facts from the About, Goals and Open Source text -->
+    {% assign more = site.data.contributions.size | minus: 3 %}
+    <dl class="glance">
+      <div><dt>Domain</dt><dd>Modern C++ · Linux · Cryptography</dd></div>
+      <div><dt>Guided by</dt><dd>SEI CERT · NIST secure coding</dd></div>
+      <div><dt>Certification</dt><dd>PCI · ISO 19790 Level-3 · Common Criteria EAL4+</dd></div>
+      <div><dt>Current focus</dt><dd>C++23 and beyond · Computer architecture · Low-level system behavior</dd></div>
+      <div><dt>Open source</dt><dd>Botan · spdlog · fmt · +{{ more }} more</dd></div>
+    </dl>
   </div>
 </section>
 
-<!-- About Me (+ Goals) -->
+<!-- About Me -->
 <section class="full-screen" id="about">
   <div class="container split">
     <div>
@@ -53,18 +65,6 @@ title: ""
         Criteria EAL4+, and maintain active contributions to open source C++ projects.
       </p>
 
-      <h3>Goals</h3>
-      <p>
-        Current focus is deepening expertise in modern C++ and its evolving standards
-        (C++23 and beyond), with emphasis on writing efficient, maintainable, and
-        correct software for performance-critical and security-sensitive systems.
-      </p>
-      <p>
-        Areas of ongoing interest include computer architecture, low-level system
-        behavior, and software correctness in Linux-based environments. This extends
-        to expanding open source contributions and engaging with the broader C++
-        community through technical discussions and code review.
-      </p>
       {% include social-links.html %}
     </div>
     <img src="{{ '/assets/images/base_site_images/potraitImage.webp' | relative_url }}" width="800" height="800" class="portrait" alt="Kağan Can Şit">
@@ -78,10 +78,6 @@ title: ""
     <div class="split split--even">
       <div>
         <h2>Experience</h2>
-        <a href="https://bilgem.tubitak.gov.tr/" target="_blank" rel="noopener noreferrer" class="company-link">
-          <img src="{{ '/assets/images/resume/TUBITAK-Bilgem.webp' | relative_url }}" width="1600" height="1340" loading="lazy" alt="TÜBİTAK BİLGEM" class="company-logo light-logo">
-          <img src="{{ '/assets/images/resume/TUBITAK-Bilgem-DarkMode.webp' | relative_url }}" width="1600" height="1340" loading="lazy" alt="TÜBİTAK BİLGEM" class="company-logo dark-logo">
-        </a>
         {% for entry in site.data.experience %}
         {% include timeline-item.html item=entry %}
         {% endfor %}
@@ -92,6 +88,14 @@ title: ""
         {% include timeline-item.html item=entry %}
         {% endfor %}
       </div>
+    </div>
+
+    <div class="companies">
+      <p class="eyebrow">Companies</p>
+      <a href="https://bilgem.tubitak.gov.tr/" target="_blank" rel="noopener noreferrer" class="company-link">
+        <img src="{{ '/assets/images/resume/TUBITAK-Bilgem.webp' | relative_url }}" width="1600" height="1340" loading="lazy" alt="TÜBİTAK BİLGEM" class="company-logo light-logo">
+        <img src="{{ '/assets/images/resume/TUBITAK-Bilgem-DarkMode.webp' | relative_url }}" width="1600" height="1340" loading="lazy" alt="TÜBİTAK BİLGEM" class="company-logo dark-logo">
+      </a>
     </div>
   </div>
 </section>
@@ -116,79 +120,77 @@ title: ""
   </div>
 </section>
 
-<!-- Open Source (+ Projects) -->
-<section class="full-screen" id="open-source">
+<!-- Open Source. The id stays "project" so old /#project links still work. -->
+<section class="full-screen" id="project">
   <div class="container">
-    <p class="eyebrow">04 / Open Source</p>
-    <h2>Open Source</h2>
-    <div class="section-intro">
-      <p>
-        Open source is a space where people from diverse cultures, languages, and backgrounds
-        come together around shared goals. As an engineer, collaborating with others to
-        build common solutions and tackle challenges is both inspiring and fulfilling.
-      </p>
-      <p>
-        I contribute to production C++ projects used in security-critical and
-        high-performance systems. Contributions span cryptographic library internals,
-        logging infrastructure, and formatting library correctness. I also develop my
-        own projects, which I share on GitHub.
-      </p>
-      <p class="hint">
-        Click on a project name to view my contributions on GitHub. You can also use the merge icon
-        on the right to see all contributions in one place. The projects are sorted by contribution
-        count, from highest to lowest.
-      </p>
-    </div>
-    <div class="social-links">
-      <a href="https://github.com/{{ site.github }}" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="Visit GitHub">
-        {% include icons/github.html %}
-      </a>
-      <iframe src="https://github.com/sponsors/{{ site.github }}/button" height="32" width="114" loading="lazy" class="sponsor-frame" title="Sponsor {{ site.github }}">
-      </iframe>
-      <a href="https://github.com/pulls?q=is%3Apr+author%3A{{ site.github }}+is%3Amerged" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="All merged pull requests"
-        title="Show All Contributes">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <circle cx="18" cy="18" r="3"></circle>
-          <circle cx="6" cy="6" r="3"></circle>
-          <path d="M13 6h3a2 2 0 0 1 2 2v7"></path>
-          <line x1="6" y1="9" x2="6" y2="21"></line>
-        </svg>
-      </a>
+    <div class="split">
+      <div>
+        <p class="eyebrow">04 / Open Source</p>
+        <h2>Open Source</h2>
+        <p>
+          Open source is a space where people from diverse cultures, languages, and backgrounds
+          come together around shared goals. As an engineer, collaborating with others to
+          build common solutions and tackle challenges is both inspiring and fulfilling.
+        </p>
+        <p>
+          I contribute to production C++ projects used in security-critical and
+          high-performance systems. Contributions span cryptographic library internals,
+          logging infrastructure, and formatting library correctness.
+        </p>
+      </div>
+
+      <!-- Summary: the number comes from _data/contributions.yml -->
+      <div class="oss-summary">
+        <p class="oss-summary__count">{{ site.data.contributions.size }}</p>
+        <p class="oss-summary__label">
+          projects I have contributed to, including Botan (cryptography),
+          spdlog (logging) and fmt (formatting).
+        </p>
+        <div class="social-links">
+          <a href="https://github.com/{{ site.github }}" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="Visit GitHub">
+            {% include icons/github.html %}
+          </a>
+          <iframe src="https://github.com/sponsors/{{ site.github }}/button" height="32" width="114" loading="lazy" class="sponsor-frame" title="Sponsor {{ site.github }}">
+          </iframe>
+          <a href="https://github.com/pulls?q=is%3Apr+author%3A{{ site.github }}+is%3Amerged" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="All merged pull requests"
+            title="Show All Contributes">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="18" cy="18" r="3"></circle>
+              <circle cx="6" cy="6" r="3"></circle>
+              <path d="M13 6h3a2 2 0 0 1 2 2v7"></path>
+              <line x1="6" y1="9" x2="6" y2="21"></line>
+            </svg>
+          </a>
+        </div>
+      </div>
     </div>
 
+    <p class="grid-note">Sorted by number of contributions</p>
     <div class="contribution-grid">
       {% for contribution in site.data.contributions %}
       <a class="contribution" href="https://github.com/{{ contribution.repo }}/pulls?q=is%3Apr+is%3A{{ contribution.state }}+author%3A{{ site.github }}">
         <span class="contribution__repo">{{ contribution.repo }}</span>
         <h3>{{ contribution.name }}</h3>
         <p>{{ contribution.description }}</p>
+        <span class="contribution__cta">View pull requests &rarr;</span>
       </a>
       {% endfor %}
     </div>
   </div>
 </section>
 
-<!-- Blog -->
+<!-- Blog (the longer introduction is on /blog/) -->
 <section class="full-screen" id="blog">
   <div class="container">
-    <p class="eyebrow">05 / Blog</p>
-    <h2>Blog</h2>
-    <div class="section-intro">
-      <p>
-        Life is a journey, sometimes surrounded by challenging obstacles, sometimes with peaceful and serene paths.
-        The conditions, the equipment we take with us and the experiences we accumulate along the way are different
-        for each of us. Yet every step, every turn leads us to new discoveries. Sometimes our paths cross; we share
-        our experiences, have a cup of tea together and chat.
-      </p>
-      <p>
-        On this page you will find small notes from my own journey. They contain my mistakes, moments of learning
-        and endless discoveries. There are many roads ahead of me that I have yet to complete and explore, but
-        looking at the maps of the roads I have crossed and trying to make sense of them is also part of this
-        adventure.
-      </p>
-      <p>
-        I hope you find something inspiring or useful for your own discoveries...
-      </p>
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">05 / Blog</p>
+        <h2>Blog</h2>
+        <p class="section-intro">
+          Small notes from my own journey: mistakes, moments of learning and discoveries.
+        </p>
+      </div>
+      <a class="more-link" href="{{ '/blog/' | relative_url }}">All posts &rarr;</a>
     </div>
 
     <!-- Latest posts (card markup: _includes/blog-card.html) -->
@@ -197,6 +199,5 @@ title: ""
       {% include blog-card.html post=post %}
       {% endfor %}
     </div>
-    <p class="more-link"><a href="{{ '/blog/' | relative_url }}">All posts &rarr;</a></p>
   </div>
 </section>

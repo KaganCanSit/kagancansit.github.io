@@ -1,12 +1,31 @@
 <footer id="contact" class="site-footer">
     <div class="container">
-        <p class="eyebrow">Contact</p>
-        <h2>Get in touch</h2>
-        <p class="footer-text">
-            For questions about C++, security engineering or anything on this site,
-            email is the most reliable way to reach me. I usually reply within a few days.
-        </p>
-        {% include social-links.html %}
+        <div class="split">
+            <div>
+                <p class="eyebrow">Contact</p>
+                <h2>Get in touch</h2>
+                <p class="footer-text">
+                    For questions about C++, security engineering or anything on this site,
+                    email is the most reliable way to reach me. I usually reply within a few days.
+                </p>
+            </div>
+
+            <!-- Labeled contact links; the email address itself is not shown as text. -->
+            <ul class="contact-list">
+                {% if site.email %}
+                <li><span>Email</span><a href="mailto:{{ site.email }}">Send an email &rarr;</a></li>
+                {% endif %}
+                {% if site.linkedin %}
+                <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/{{ site.linkedin }}/" target="_blank" rel="noopener noreferrer">in/{{ site.linkedin }} &#8599;</a></li>
+                {% endif %}
+                {% if site.github %}
+                <li><span>GitHub</span><a href="https://github.com/{{ site.github }}" target="_blank" rel="noopener noreferrer">{{ site.github }} &#8599;</a></li>
+                {% endif %}
+                {% if site.twitter.username %}
+                <li><span>X</span><a href="https://x.com/{{ site.twitter.username }}" target="_blank" rel="noopener noreferrer">@{{ site.twitter.username }} &#8599;</a></li>
+                {% endif %}
+            </ul>
+        </div>
         <p class="copyright-text">&copy; {{ site.time | date: '%Y' }} {{ site.title }}</p>
     </div>
 </footer>
