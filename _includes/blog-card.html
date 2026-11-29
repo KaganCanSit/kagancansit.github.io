@@ -1,23 +1,15 @@
 {% comment %}
-  Blog post card, used on the homepage and on /blog/.
+  Blog post card, used on the homepage and on /blog/ inside a .post-grid.
   Usage: {% include blog-card.html post=post %}
   Add eager=true for a card that is visible on load: its image is then
   fetched first instead of lazily.
 {% endcomment %}
-<div class="col-lg-6">
-    <div class="card">
-        <a href="{{ include.post.url | relative_url }}">
-            <div class="card__image-container">
-                {% if include.post.lang %}
-                <span class="card__lang">{{ include.post.lang | upcase }}</span>
-                {% endif %}
-                <img src="{{ include.post.image | relative_url }}" width="1368" height="768"
-                    {% if include.eager %}fetchpriority="high"{% else %}loading="lazy"{% endif %} class="card__image" alt="{{ include.post.title }}">
-                <div class="card__overlay">
-                    <h3 class="card__title">{{ include.post.title }}</h3>
-                    <time class="card__date">{{ include.post.date | date: "%B %d, %Y" }}</time>
-                </div>
-            </div>
-        </a>
-    </div>
-</div>
+<a class="post-card" href="{{ include.post.url | relative_url }}">
+    <img src="{{ include.post.image | relative_url }}" width="1368" height="768"
+        {% if include.eager %}fetchpriority="high"{% else %}loading="lazy"{% endif %} class="post-card__image" alt="">
+    <span class="post-card__meta">
+        <time datetime="{{ include.post.date | date_to_xmlschema }}">{{ include.post.date | date: "%Y-%m-%d" }}</time>
+        {% if include.post.lang %}&middot; {{ include.post.lang | upcase }}{% endif %}
+    </span>
+    <h3 class="post-card__title">{{ include.post.title }}</h3>
+</a>

@@ -1,10 +1,12 @@
-# Menu links, shown in the top menu bar and in the mobile slide-in menu.
-# Rendered by _includes/nav.html.
-- title: "Project"
-  url: "/#project"
-- title: "Blog"
-  url: "/#blog"
+# Menu links, shown in the top menu bar and in the mobile slide-in menu, in
+# the same order as the homepage sections. Rendered by _includes/nav.html.
 - title: "About"
   url: "/#about"
+- title: "Experience"
+  url: "/#experience"
+- title: "Open Source"
+  url: "/#open-source"
+- title: "Blog"
+  url: "/blog/"
 - title: "Contact"
   url: "/#contact"

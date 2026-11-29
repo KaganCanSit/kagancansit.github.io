@@ -20,12 +20,13 @@ This repository contains the source code for my personal portfolio website. The 
 
 ### Features
 
-- Responsive design with dark/light theme support (persisted via `localStorage`, flicker-free on load)
+- Responsive design with dark/light theme support (follows the system setting until changed, persisted via `localStorage`, flicker-free on load)
 - Blog system with Markdown-based posts, pagination, and a dedicated `/blog/` archive
 - Homepage content (experience, education, tools, open source contributions) driven by `_data/*.yml`
 - Project showcase and open source contribution tracking
 - SEO optimized via `jekyll-seo-tag` and `jekyll-sitemap` (canonical URLs, Open Graph, sitemap.xml)
-- Fast loading with optimized (WebP, lazy-loaded) assets and CDN Subresource Integrity
+- Fast loading: no CSS framework, self-hosted fonts, optimized (WebP, lazy-loaded) images
+- Content Security Policy and Referrer-Policy (meta tags; GitHub Pages cannot set headers)
 - CI quality gate (Jekyll build + HTML-Proofer link/image/script checks) on every pull request
 
 ## Technology Stack
@@ -34,7 +35,8 @@ This repository contains the source code for my personal portfolio website. The 
 |----------|------------|
 | Static Site Generator | Jekyll 4.4.x |
 | Hosting | GitHub Pages |
-| Styling | Bootstrap 5 grid + reboot (CDN) + custom CSS |
+| Styling | Custom CSS (Sass), no framework |
+| Fonts | Inter, JetBrains Mono (self-hosted) |
 | Icons | Inline SVG |
 | Analytics | Google Analytics |
 | SEO | jekyll-seo-tag, jekyll-sitemap |
@@ -54,7 +56,7 @@ kagancansit.github.io/
 │   ├── nav.html              # Navigation bar + theme toggle
 │   ├── footer.html           # Footer section
 │   ├── blog-card.html        # Blog post preview card
-│   ├── timeline-item.html    # Experience/education timeline entry
+│   ├── timeline-item.html    # Experience/education entry
 │   ├── pagination-nav.html   # Blog pagination controls
 │   ├── social-links.html     # Social/contact links
 │   └── icons/                # Inline SVG icon partials
@@ -64,7 +66,8 @@ kagancansit.github.io/
 ├── _posts/                   # Blog posts (Markdown)
 ├── assets/
 │   ├── css/                  # Stylesheets (Sass)
-│   ├── js/                   # JavaScript (theme toggle, mobile menu)
+│   ├── fonts/                # Self-hosted WOFF2 fonts + licenses
+│   ├── js/                   # Theme (theme-init.js), menu (site.js), analytics
 │   └── images/               # Media files (WebP)
 ├── index.html                # Homepage
 ├── blog.html                 # Paginated blog archive (/blog/)
@@ -134,8 +137,7 @@ _posts/YYYY-MM-DD-post-slug.md
 
 ## Acknowledgments
 
-- Base template derived from [Marvel Template](https://www.free-css.com/free-css-templates/page270/marvel)
-- Illustrations by [Freepik](https://www.freepik.com/)
+- Fonts: [Inter](https://github.com/rsms/inter) and [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono), both under the SIL Open Font License 1.1 (see `assets/fonts/`)
 
 ## Contributing
 
