@@ -1,7 +1,6 @@
-# Education shown in the "Education" timeline on the homepage.
-# Rendered by _includes/timeline-item.html — newest entry first.
-- year: "2023"
-  title: "Software Engineering"
+# Education shown in the "Education" column on the homepage.
+# Rendered by _includes/entry.html — newest entry first.
+- title: "Software Engineering"
   org: "Manisa Celal Bayar University"
   period: "September 2020 - June 2023"
   gpa: "3.69 / 4.00"
@@ -11,8 +10,7 @@
       Celal Bayar University. Throughout my education, I engaged in various side
       projects to enhance my software skills.
 
-- year: "2019"
-  title: "Mechatronics Engineering"
+- title: "Mechatronics Engineering"
   org: "Düzce University"
   period: "September 2019 - June 2020"
   gpa: "3.60 / 4.00"

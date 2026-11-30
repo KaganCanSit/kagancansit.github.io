@@ -1,7 +1,6 @@
-# Work experience shown in the "Experience" timeline on the homepage.
-# Rendered by _includes/timeline-item.html — newest entry first.
-- year: "2023"
-  title: "Software Engineer"
+# Work experience shown in the "Experience" column on the homepage.
+# Rendered by _includes/entry.html — newest entry first.
+- title: "Software Engineer"
   org: "TÜBİTAK BİLGEM - UEKAE"
   period: "June 2023 - Present"
   details:
@@ -32,8 +31,7 @@
       certification processes — including assigned task execution and
       documentation.
 
-- year: "2022"
-  title: "Junior Software Engineer"
+- title: "Junior Software Engineer"
   org: "TÜBİTAK BİLGEM - UEKAE"
   period: "November 2022 - June 2023"
   details:
@@ -44,8 +42,7 @@
       and maintainable C++ systems under real-world and security-critical
       constraints.
 
-- year: "2022"
-  title: "Candidate Software Engineer"
+- title: "Candidate Software Engineer"
   org: "TÜBİTAK BİLGEM - UEKAE"
   period: "September 2022 - October 2022"
   details:
@@ -53,8 +50,7 @@
       I joined TÜBİTAK BİLGEM – UEKAE as an intern and continued as a Candidate
       Engineer for two months.
 
-- year: "2022"
-  title: "Software Engineer Summer Intern"
+- title: "Software Engineer Summer Intern"
   org: "TÜBİTAK BİLGEM - UEKAE"
   period: "July 2022 - September 2022"
   details:

@@ -1,6 +1,6 @@
 # kagancansit.github.io
 
-This repository contains the source code for my personal portfolio website. The site showcases my professional experience, technical projects, open source contributions, and blog posts focused on software engineering topics including C++, Linux, cryptography, and security.
+This repository contains the source code for my personal portfolio website. The site showcases my professional experience, open source contributions, and blog posts focused on software engineering topics including C++, Linux, cryptography, and security.
 
 > I'm not a web developer by trade - my focus is on C++ and security-related development. This site is a learning project, and I'm always open to feedback and contributions!
 
@@ -14,18 +14,19 @@ This repository contains the source code for my personal portfolio website. The 
 >   - `_config.yml` - Site title, description, social links
 >   - `_config.yml` - Google Analytics ID (`google_analytics`), or remove it to disable tracking
 >   - `assets/images/` - Replace personal images
->   - `_data/*.yml` - Replace Experience and Open Source Contributes
+>   - `_data/*.yml` - Replace experience, education, tools and open source contributions
 > 3. **Publish Only After Customization**
 >   Do not publish the cloned repository until you have completed the above steps to avoid displaying someone else's personal information.
 
 ### Features
 
-- Responsive design with dark/light theme support (persisted via `localStorage`, flicker-free on load)
+- Responsive design with dark/light theme support (follows the system setting until changed, persisted via `localStorage`, flicker-free on load)
 - Blog system with Markdown-based posts, pagination, and a dedicated `/blog/` archive
 - Homepage content (experience, education, tools, open source contributions) driven by `_data/*.yml`
-- Project showcase and open source contribution tracking
+- Open source contribution cards; the project count is derived from `_data/contributions.yml`
 - SEO optimized via `jekyll-seo-tag` and `jekyll-sitemap` (canonical URLs, Open Graph, sitemap.xml)
-- Fast loading with optimized (WebP, lazy-loaded) assets and CDN Subresource Integrity
+- Fast loading: no CSS framework, self-hosted fonts, optimized (WebP, lazy-loaded) images
+- Content Security Policy and Referrer-Policy (meta tags; GitHub Pages cannot set headers)
 - CI quality gate (Jekyll build + HTML-Proofer link/image/script checks) on every pull request
 
 ## Technology Stack
@@ -34,7 +35,8 @@ This repository contains the source code for my personal portfolio website. The 
 |----------|------------|
 | Static Site Generator | Jekyll 4.4.x |
 | Hosting | GitHub Pages |
-| Styling | Bootstrap 5 grid + reboot (CDN) + custom CSS |
+| Styling | Custom CSS (Sass), no framework |
+| Fonts | Inter, JetBrains Mono (self-hosted) |
 | Icons | Inline SVG |
 | Analytics | Google Analytics |
 | SEO | jekyll-seo-tag, jekyll-sitemap |
@@ -50,11 +52,11 @@ kagancansit.github.io/
 ├── _config.yml               # Jekyll configuration
 ├── _data/                    # Menu links and homepage content (experience, education, tools, contributions)
 ├── _includes/                # Reusable components
-│   ├── head.html             # Meta tags, stylesheets, SEO
+│   ├── head.html             # Meta tags, security policy, stylesheets, SEO, analytics
 │   ├── nav.html              # Navigation bar + theme toggle
 │   ├── footer.html           # Footer section
 │   ├── blog-card.html        # Blog post preview card
-│   ├── timeline-item.html    # Experience/education timeline entry
+│   ├── entry.html            # Experience/education entry
 │   ├── pagination-nav.html   # Blog pagination controls
 │   ├── social-links.html     # Social/contact links
 │   └── icons/                # Inline SVG icon partials
@@ -64,7 +66,8 @@ kagancansit.github.io/
 ├── _posts/                   # Blog posts (Markdown)
 ├── assets/
 │   ├── css/                  # Stylesheets (Sass)
-│   ├── js/                   # JavaScript (theme toggle, mobile menu)
+│   ├── fonts/                # Self-hosted WOFF2 fonts + licenses
+│   ├── js/                   # Theme (theme-init.js), menu (site.js), analytics
 │   └── images/               # Media files (WebP)
 ├── index.html                # Homepage
 ├── blog.html                 # Paginated blog archive (/blog/)
@@ -101,6 +104,13 @@ bundle exec jekyll build
 # Output generated in _site/ directory
 ```
 
+### Check the Build
+The same check CI runs on every pull request (internal links, images, scripts):
+```bash
+bundle exec htmlproofer _site --disable-external --checks Links,Images,Scripts
+```
+Run it with a UTF-8 locale (e.g. `LANG=C.UTF-8`). Otherwise Ruby reads the pages as ASCII, skips every page containing Turkish characters and still reports success.
+
 ## Content Management
 
 ### Adding a Blog Post
@@ -122,6 +132,14 @@ Post content here...
 
 The header `image` should be 1368×768 px (WebP): blog cards and the post page reserve space for that size before the image loads.
 
+To embed a video, use the `video-embed` wrapper (inline `style` attributes are blocked by the security policy):
+
+```html
+<div class="video-embed">
+  <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="Video title" allowfullscreen></iframe>
+</div>
+```
+
 ### File Naming Convention
 ```
 _posts/YYYY-MM-DD-post-slug.md
@@ -132,10 +150,14 @@ _posts/YYYY-MM-DD-post-slug.md
 - Homepage lists (experience, education, tools, contributions): `_data/*.yml`
 - Colors, fonts and sizes: the variables at the top of `assets/css/base-site.scss`
 
+### Content Security Policy
+`_includes/head.html` contains a Content-Security-Policy meta tag (GitHub Pages cannot set HTTP headers). It allows only this site plus Google Analytics, the GitHub Sponsors button and YouTube embeds. Anything else is blocked by the browser **without a visible error**: the reason appears only in the developer console.
+
+When adding a new external source (a script, an embed such as CodePen or an X post, a font or image host), add its host to the matching directive (`script-src`, `frame-src`, `font-src`, `img-src`, ...). Inline `<script>` blocks and `style="..."` attributes are not allowed; put code in `assets/js/` and styles in `assets/css/base-site.scss`.
+
 ## Acknowledgments
 
-- Base template derived from [Marvel Template](https://www.free-css.com/free-css-templates/page270/marvel)
-- Illustrations by [Freepik](https://www.freepik.com/)
+- Fonts: [Inter](https://github.com/rsms/inter) and [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono), both under the SIL Open Font License 1.1 (see `assets/fonts/`)
 
 ## Contributing
 

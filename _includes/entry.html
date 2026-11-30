@@ -1,0 +1,29 @@
+{% comment %}
+  Renders one experience/education entry from _data/experience.yml or
+  _data/education.yml. Usage: {% include entry.html item=entry %}
+{% endcomment %}
+<article class="entry">
+    <p class="entry__when">{{ include.item.period }}</p>
+    <h3>{{ include.item.title }}</h3>
+    <p class="entry__org">{{ include.item.org }}{% if include.item.gpa %} &middot; GPA {{ include.item.gpa }}{% endif %}</p>
+
+    {% if include.item.details or include.item.key_areas %}
+    <details class="entry__details">
+        <summary>Learn More</summary>
+        <div class="details-content">
+            {% for paragraph in include.item.details %}
+            <p>{{ paragraph }}</p>
+            {% endfor %}
+
+            {% if include.item.key_areas %}
+            <p class="details-title">{{ include.item.key_areas_title | default: "Key Areas" }}</p>
+            <ul class="details-list">
+                {% for area in include.item.key_areas %}
+                <li>{{ area }}</li>
+                {% endfor %}
+            </ul>
+            {% endif %}
+        </div>
+    </details>
+    {% endif %}
+</article>

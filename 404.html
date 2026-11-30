@@ -7,33 +7,12 @@ hide_footer: true
 
 <section class="full-screen">
     <div class="container">
-        <div class="row align-items-center g-4 g-lg-5">
-            <div class="col-lg-6">
-                <h1>Oops! Page Not Found...</h1>
-                <p>
-                    Hello there! It looks like this cute cat led you to the wrong place while playing with its yarn.
-                    Or maybe the page has been moved or removed. Maybe I even closed the site completely and left.
-                    🐾
-                </p>
-
-                <h3>Fun Facts</h3>
-                <p>
-                    Did you know that cats are actually great navigators? But this little rascal likes to play with
-                    yarn even more 😺
-                </p>
-                
-                <h3>What Can You Do?</h3>
-                <p>
-                    By accessing the <a href="{{ '/' | relative_url }}">Home Page</a>, you can start again, or if it's content
-                    you're looking for, you can browse and explore pages like <a href="{{ '/#blog' | relative_url }}">Blog</a>,
-                    <a href="{{ '/#project' | relative_url }}">Projects</a>, etc.
-                </p>
-            </div>
-            <div class="col-lg-6">
-                <a href="https://www.freepik.com/free-vector/404-error-with-cute-animal-concept-illustration_7938322.htm">
-                    <img src="{{ '/assets/images/base_site_images/404-error.webp' | relative_url }}" width="800" height="800" loading="lazy" class="img-fluid" alt="404 Error Images">
-                </a>
-            </div>
-        </div>
+        <p class="eyebrow">Error 404</p>
+        <h1>Page not found</h1>
+        <p class="lead">The page may have been moved or removed, or the address may be mistyped.</p>
+        <p class="hero-links">
+            <a href="{{ '/' | relative_url }}">Home page</a>
+            <a href="{{ '/blog/' | relative_url }}">All posts</a>
+        </p>
     </div>
 </section>

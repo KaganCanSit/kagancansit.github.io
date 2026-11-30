@@ -1,14 +1,14 @@
 // Theme toggle and mobile menu.
-// window.applyTheme is defined in _layouts/default.html so the saved theme
-// is applied before the first paint.
+// window.applyTheme is defined in assets/js/theme-init.js, which runs before
+// the first paint.
 
 document.addEventListener('DOMContentLoaded', () => {
-  // The toggle icon did not exist yet at first paint; sync it now.
+  // The toggle button did not exist yet at first paint; sync aria-pressed now.
   window.applyTheme();
 
   // Theme toggle (moon / sun button)
   document.querySelector('.color-mode').addEventListener('click', () => {
-    const isDark = !document.body.classList.contains('dark-mode');
+    const isDark = !document.documentElement.classList.contains('dark-mode');
     try {
       localStorage.setItem('dark-mode-state', isDark ? '1' : '0');
     } catch {
