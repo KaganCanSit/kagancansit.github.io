@@ -90,7 +90,6 @@ html {
     scroll-behavior: smooth;
     /* Menu links (#about, #experience, ...) stop below the sticky header. */
     scroll-padding-top: var(--header-height);
-    scrollbar-color: var(--border) var(--bg);
 }
 
 body {
@@ -1245,4 +1244,26 @@ a.page-link:hover {
     font-size: 0.75rem;
     letter-spacing: 0.04em;
     color: var(--muted);
+}
+
+
+/* 13. SCROLLBAR ----------------------------------------------------------- */
+/* Thin, rounded thumb (Chrome, Edge, Safari). The standard scrollbar-color /
+   scrollbar-width properties are set only where ::-webkit-scrollbar is not
+   supported (Firefox): in Chrome 121+ they would replace this styling with
+   the wide default scrollbar. */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--muted);
+    border-radius: 8px;
+}
+
+@supports not selector(::-webkit-scrollbar) {
+    html {
+        scrollbar-width: thin;
+        scrollbar-color: var(--muted) transparent;
+    }
 }
