@@ -13,7 +13,7 @@ Merhabalar, bugün sizleri biraz kodlamadan uzak olan özelleştirme ve tasarım
 
 Boyaları kap gel, bakalım gün sonunda neler olacak?
 
-### Readme Dosyası Nedir?
+## Readme Dosyası Nedir?
 
 Readme dosyası aslında Github üzerinde yer alan ve proje depolarının (Repository) yanına eklediğimiz genellikle kurulum, kullanım, geliştirme safhalarına dair bilgiler verdiğimiz bir açıklama dosyasıdır. Burada bahsettiğim teknik kullanım için [bu adrese](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes) ve buradaki [Medium makale içeriğine](https://medium.com/kodcular/neden-readme-dosyas%C4%B1n%C4%B1-eklemeliyiz-b9dce0adf34c) bir bakabilirsin.
 
@@ -25,7 +25,7 @@ Fakat belirli bir süre önce Github herkese açık olarak profil oluşturmamız
 
 Şimdi dokümantasyona dayalı olmayan ve profil oluşturma amacı taşıyan bu Readme dosyası hakkında "Nasıl oluşturulur?", "Nasıl özelleştirilebilir?", "Hangi kaynaklardan yararlanılabilir?" gibi birçok soruyu duyar gibiyim. Sakin ol! Arkana yaslan, beraber bir bakalım.
 
-### Profil Özelliği İçin Readme Dosyası Nasıl Oluşturulur?
+## Profil Özelliği İçin Readme Dosyası Nasıl Oluşturulur?
 
 İlk olarak profil sayfamızda görüntülenmesi için Readme dosyamızı oluşturmalıyız. Bunun için kullanıcı adımız ile aynı ada sahip özel bir depo (Repsoitory) ve bir adet Markdown (.md) uzantılı bir Readme dosyası oluşturmalıyız. Adım adım göstermek gerekirse;
 
@@ -57,13 +57,13 @@ Son adım olarak yukarıda da bahsettiğim Markdown uzantısına sahip olan ve b
 
 Şimdi özelleştirmek için Readme dosyamız hazır. İlk olarak sizleri küçük hazır bir taslak ile karşılayacaktır. Biraz kurcalamanız yeterli.
 
-### Readme Dosyasını Özelleştirmek
+## Readme Dosyasını Özelleştirmek
 
 Şimdi, her şey hazır olduğuna göre özelleştirmelerimize başlayabiliriz. Burada sizlerin kişisel tercihleri farklı yönlerde olacaktır. Bu yüzden daha çok tasarım araçları ve kaynakları üzerinden ilerleyeceğim.
 
 Kendi adıma uğraştırıcı olsa da kişisel olarak kendi isteğim doğrultusunda özelleştirmeyi seviyorum. Fakat "O kadar zaman ayırmak istemiyorum." derseniz. Hazır site araçları sayesinde de tasarım yapabilirsiniz. Bunun için bir sonraki başlık olan "Hazır Site Üzerinden Tasarım" kısmına geçebilirsiniz.
 
-### Biraz İlham
+## Biraz İlham
 
 Profilinizi özelleştirmeye başlamadan önce biraz ilham ve fikre ihtiyaç duyabilirsiniz. Bu durum elbette çok normal bunun için sizlere [şu Github deposunu](https://github.com/abhisheknaiidu/awesome-github-profile-readme) ve [bu web sayfasını](https://zzetao.github.io/awesome-github-profile/) öneriyorum. Bu iki link üzerinden diğer geliştiricilerin daha önce oluşturmuş olduğu Github Readme dosyalarını görüntüleyebilir, inceleyebilirsiniz.
 
@@ -75,7 +75,7 @@ Elbette burada tüm içeriği birebir aynı şekilde almak doğru olmayacaktır.
 
 ![Markdown Örnek 2](/assets/images/blogs/github_profili_icin_readme_olusturma/08.Github_Icin_Readme.webp)
 
-### Profil İstatistiklerim Neler, Kaç Adet Kod Depom Var?
+## Profil İstatistiklerim Neler, Kaç Adet Kod Depom Var?
 
 Bu sorulara dair görsel olarak araçları Markdown dosyanızın içerisine yerleştirebilirsiniz. Bunun için güzel bir depo önerim var. [Şu adrese](https://github.com/anuraghazra/github-readme-stats) ilk olarak bir göz atın.
 
@@ -83,19 +83,19 @@ Bu sorulara dair görsel olarak araçları Markdown dosyanızın içerisine yerl
 
 Bu depo (Repository) içerisinde sizlerin Github içerisinde aktifliğinize, dil tercihlerinize ve araçlarınıza dair metrikleri görsel olarak sunan birçok araç bulacaksınız. Bu araçları Markdown dosyasına kolaylıkla ekleyebilir. Renk, tema ve boyutlarını özelleştirebilirsiniz. Sadece kısaca göz atarak kullanım biçimini dikkatlice okumanız yeterli.
 
-### Profilim Kaç Kez Ziyaret Edildi? Özel Bildiri Butonları Oluşturabilir Miyim?
+## Profilim Kaç Kez Ziyaret Edildi? Özel Bildiri Butonları Oluşturabilir Miyim?
 
 Bu gibi soruların cevaplarını vermek ve herkese gösterebilmek için ise [git-badges](https://github.com/pujux/badge-it) ve [Shields.io](https://github.com/badges/shields) adlı siteler sizlere yol gösterecektir. Bir buton içerisinde bu bilgileri kapsayan küçük görsel eklentileri basit linkler aracılığıyla Markdown dosyanıza ekleyebilirsiniz.
 
 ![Badges Örneği](/assets/images/blogs/github_profili_icin_readme_olusturma/10.Github_Icin_Readme.webp)
 
-### Bu Siteler Haricinde Kendi Görsellerimi ve İçeriklerime Nasıl Yer Verebilirim?
+## Bu Siteler Haricinde Kendi Görsellerimi ve İçeriklerime Nasıl Yer Verebilirim?
 
 Yukarıda yer vermiş olduğum siteler haricinde [Canva](https://www.canva.com/) (Banner Görsel İçerik, GIF Hazırlama), [Unsplash](https://unsplash.com/) (Telifsiz Fotoğraf), [Freepik](https://www.freepik.com/) (Telifsiz Vektör, Fotoğraf), [GIPHY](https://giphy.com/) gibi sitelerden yararlanabilirsiniz. Buradan almış olduğunuz alıntıları linkler aracılığıyla Readme adını verdiğimiz markdown dosyanıza ekleyebilirsiniz.
 
 **NOT:** Readme dosyanız içerisinde HTML, CSS, JavaScript gibi teknolojileri de kullanabilirsiniz. Bu teknolojiler için örnekleri ise ilk giriş kısmında yer alan "İlham Alın" kısmı altında yer vermiş olduğum örnek tasarımlara bakmanız yeterli.
 
-### Hazır Site Üzerinden Tasarım
+## Hazır Site Üzerinden Tasarım
 
 ![Hazır Site](/assets/images/blogs/github_profili_icin_readme_olusturma/11.Github_Icin_Readme.webp)
 
@@ -111,7 +111,7 @@ Yukarıda yer vermiş olduğum siteler, araçların yardımıyla ve basit düzey
 
 **Sağlıcakla kalın…**
 
-### Kaynakça
+## Kaynakça
 
 - [About READMEs / GitHub Docs](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes)
 - [Neden README dosyasını eklemeliyiz! / by nafi durmuş Medium](https://medium.com/kodcular/neden-readme-dosyas%C4%B1n%C4%B1-eklemeliyiz-b9dce0adf34c)

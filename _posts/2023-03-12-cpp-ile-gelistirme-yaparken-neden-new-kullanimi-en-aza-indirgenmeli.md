@@ -15,7 +15,7 @@ Ancak bu özellikleri nedeniyle C++ diğer dillere göre daha karmaşık bir syn
 
 Şimdi genel bir bakış açısı sunduktan sonra konuyu daha da özelleştirebiliriz.
 
-### "New" Deyimini Kullandığımızda Neler Gerçekleşir?
+## "New" Deyimini Kullandığımızda Neler Gerçekleşir?
 
 "Neden daha az kullanmalıyız?" sorusuna doğru bir cevap verebilmek için C++ dilinin genel yapısı hakkında bilgi sahibi olmak ve "new" kullanımı sonrası bellek olaylarının sonuçlarını bilmek önemlidir.
 
@@ -41,7 +41,7 @@ Asla unutmamak gerekir. __C ve C++ kaynak yönetimi için bir Garbage Collector'
 
 ![Error](/assets/images/blogs/C++_Ile_Gelistirme_Yap._Neden_new_En_Aza_Ind/Error.webp)
 
-### Memory Leak - Bellek Sızıntısı İçin Basit Bir Örnek
+## Memory Leak - Bellek Sızıntısı İçin Basit Bir Örnek
 
 {% raw %}
 <!-- Youtube Video Content -->
@@ -55,7 +55,7 @@ Asla unutmamak gerekir. __C ve C++ kaynak yönetimi için bir Garbage Collector'
 
 ! C ve C++ bellek yönetimi için sizlere farklı yollar sunuyor fakat "Garbage Collector" bulunmayışıyla birlikte yönetimin tüm sorumluluğunu da size devrediyor.
 
-### Peki! Çözüm Yolu Nedir?
+## Peki! Çözüm Yolu Nedir?
 
 C++ bizlere bu durum için __"Smart Pointers / Akıllı İşaretçiler"__ gibi bir yol sunuyor. Yaptığımız "new" tanımlarının "Dynamic Memory Allocation / Dinamik Bellek Ayırma" yerine "Automatic Memory Allocation / Otomatik Bellek Ayırma" ile gerçekleşmesini sağlayabilirsiniz.
 
@@ -71,19 +71,19 @@ Programınızın performansı ve kaynak yönetimi için bu yol sizlere daha iyi 
 
 Bu örnek üzerinden baktığımızda ise if şartı içerisinde program return ettiğinde var olan değişken değeri için bellek alanı iade ediliyor. Çünkü "Destructor / Yıkıcı" çağrısının gerçekleştiğini görüyoruz. Ayrıca nesnenin bellek adresi boşaltılarak yeniden kullanılmak üzere tahsis ediliyor.
 
-### Neden Smart Pointer?
+## Neden Smart Pointer?
 
 Otomatik Bellek Ayırma işlemi, Dinamik Bellek Ayırma işlemine kıyasla daha hızlı ve güvenlidir. "heap" yapısı için adresler değişicidir ve bellek alanında sıralı değildirler. Adresci kayıtlarının tutulması ve değerlere erişim maliyetlidir. Bu maliyetler beraberinde performans kaybına yol açar.
 
 Otomatik Bellek Ayırma işleminde yer alan "stack" yapısı için ise değerler "FILO (First In Last Out)" olarak tutulduğundan erişim hızlıdır. Değişkenlerin iadesinde "Memory Leak" hatalarının önüne geçer.
 
-### Sonuç
+## Sonuç
 
 "New" deyimini kullanmaktan her zaman kaçınmak zorunda değilsiniz. Özellikle yığın boyutuna oranla daha fazla veri almanız gerektiğinde veya new ifadesinin iadesini iyi yönetebileceğiniz durumlarda "new" kullanabilirsiniz.
 
 Ancak mümkün olduğunca "Smart Pointers / Akıllı İşaretçileri" kullanmanız bellek kaynaklarını daha iyi yönetmenize yardımcı olacaktır. TheCherno kanalına ait "[SMART POINTERS in C++](https://www.youtube.com/watch?v=UOB7-B2MfwA)" ve CoffeeBeforeArch kanalına ait "[C++ Best Practices: RAII](https://youtu.be/LU62nNsigjs)" içeriklerini izleyerek daha fazla bilgi edinebilirsiniz.
 
-### Kaynakça
+## Kaynakça
 
 - [Stackoverflow - Why should C++ programmers minimize use of 'new'?](https://stackoverflow.com/questions/6500313/why-should-c-programmers-minimize-use-of-new)
 - [Stackoverflow - Why doesn't C++ have a garbage collector?](https://stackoverflow.com/questions/147130/why-doesnt-c-have-a-garbage-collector)

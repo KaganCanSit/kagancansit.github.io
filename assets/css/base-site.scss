@@ -966,24 +966,8 @@ body.sidebar-open {
     padding-block: 4rem 6rem;
 }
 
-/* /blog/ introduction: heading and first sentence on the left, the rest
-   of the text on the right (stacked on phones) */
+/* /blog/ introduction: a short scope sentence above the cards */
 .blog-intro .lead {
-    margin-bottom: 0;
-}
-
-@media (min-width: 992px) {
-    .blog-intro.split {
-        grid-template-columns: 5fr 7fr;
-        align-items: end;
-    }
-}
-
-.blog-intro__text p {
-    color: var(--muted);
-}
-
-.blog-intro__text p:last-child {
     margin-bottom: 0;
 }
 

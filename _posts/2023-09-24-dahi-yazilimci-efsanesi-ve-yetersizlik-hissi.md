@@ -11,7 +11,7 @@ description: "Yazılım dünyasında dahi programcı miti, ekip çalışması ve
 
 Başlamadan önce şunu belirtmeliyim: Aşağıda yer alan içeriği oluştururken **farklı mühendislerin, yazarların ve bilim insanlarının görüşlerini ele alarak kendi düşüncelerime yer verdim.** İçeriğin genel kapsamının benim bakış açımdan olduğunu bilmelisin.
 
-### Giriş
+## Giriş
 
 Hayatımız boyunca çeşitli alanlarda becerilerimizi geliştirmeye ve bilgimizi artırmaya çalışırız. Ancak hangi yeteneklere sahip olursak olalım, bu kazanımları edinmek için büyük bir çaba harcamamız gerekir.
 
@@ -33,7 +33,7 @@ Peki karşımızda sayısız teknolojik araç ve programlama dili, çözülmesi 
 </div>
 {% endraw %}
 
-### Temel
+## Temel
 
 Temeli atarken bizlere hem mesleki olarak verdikleri örneklerle hem sordukları sorularla güzel bir bakış açısı kazandıracak olan Fitzpatrick ve Collins Sussman'a kulak verelim.
 
@@ -65,7 +65,7 @@ Tamam, şimdi burada videoyu bir kenara koyalım ve çeşitli sorularla durumu d
 
 [Arka Plan Görseli: Unsplash / Alexander Grey](https://unsplash.com/photos/_vkztdUDhvY)
 
-#### Neden geliştirdiklerimizi, yaptıklarımızı topluma atfetmekten bu kadar korkuyoruz? Bu korku neden çözülmesi gereken bir sorun?
+### Neden geliştirdiklerimizi, yaptıklarımızı topluma atfetmekten bu kadar korkuyoruz? Bu korku neden çözülmesi gereken bir sorun?
 
 Genel akışı ve çerçeveyi önümüze alarak düşünelim. Birden fazla insan ile etkileşimde bulunarak, karmaşık, çözmesi zaman alan ve emek isteyen çeşitli problemleri çözmeye çalışıyoruz. Bu süreçte ise doğal olarak birçok hatalar yapıyoruz. Bu hataların bir kısmı bizi geliştirirken bir kısmı ise bizi yıpratıyor. Fakat bizler hata yapmaktan kaçınmaya çalışmak yerine, çeşitli fikirlerin peşinden gidiyoruz.
 
@@ -97,7 +97,7 @@ Günümüzde Open Source projeler, Github gibi platformlar sayesinde çok daha k
 
 "Başkalarının hatalarından öğrenmek, yaşamınızı daha kolay ve daha verimli hale getirebilir." - Bill Gates
 
-#### Bu `dahi` yazılımcıları `dahi` kabul etmemizi sağlayan ne?
+### Bu `dahi` yazılımcıları `dahi` kabul etmemizi sağlayan ne?
 
 Yukarıda örneklerde de verilen Linus Torvalds, Bill Gates, Guido gibi kişiler elbette teknik becerilerini belirli bir seviyenin üzerine çıkarmış geliştiricilerdir. Fakat sanılanın aksine tamamıyla kendileri bütün projeleri tek başlarına geliştirmemişlerdir. Örneğin, Linus Torvalds Linux çekirdeğini tek başına geliştirmemiştir. Veya Bill Gates Microsoft'u tek başına kurmamıştır. Bu kişilerin ortak noktası ise ekip çalışması ve paylaşım üzerine kurulu olmasıdır. Başardıkları ve ulaştıkları popülariteyle birlikte atfettiklerimizden biri de 'dahi' tutumudur. Topluluğa liderlik eden, düşüncelerini paylaşan, fikirlerini aktaran ve birçok kişinin faydalanmasını sağlayan kişilerdir.
 
@@ -113,9 +113,9 @@ Ayrıca Open Source dediğimiz kültürün de temellerini atan insanlardan biris
 
 Elbette bu örnek dünya üzerinde gerçekten dahi olan yazılımcı yok demek değildir. Fakat az sayı da olduklarını kabul etmek gerekir. Kendi başlarına fark yaratmaları ve birçok kişinin faydalanmasını sağlamaları mevcut koşullara bakıldığında bir hayli zordur.
 
-#### Dahi olmayı isteme tuzağına karşı ne yapılmalı?
+### Dahi olmayı isteme tuzağına karşı ne yapılmalı?
 
-#### Egoyu bırakmak!
+### Egoyu bırakmak!
 
 Burada tekrardan videoya dönmek istiyorum. Open Source dünyasında meşhur olan "Apache Software Foundation" için güzel bir örnek veriliyor. Çeşitli geliştirmelerin yapılması ve büyütülmesi için gelen tekliflerin olduğu ve bu tekliflerin genellikle milyonlarca satır kod olduğundan bahsediliyor. Fakat Brian Fitzpatrick'in söylemiyle "Topluluk, Apache Yazılım Vakfı'ndaki her projenin özüdür. Onlar için koddan daha önemli olan şey budur." söylemi olayı farklı bir noktaya taşıyor.
 
@@ -125,7 +125,7 @@ Ego ise topluluğun size sağladığı tüm bu katkıları, gereken şartları e
 
 Yukarıda yer verdiğim hatalara benzer durumlar hep olacaktır. Asıl hedeflememiz gereken nokta farklı yolları hızlı bir şekilde deneyerek doğru yolu bulmak, hatalardan nasıl kaçınabileceğimiz olmalıdır. Bu düşünce sistemiyle kendimizi gelişimimiz için tam potansiyel bir şekilde kullanabiliriz. Bu konu hakkında çok detaylı ve güzel bulduğum bir diğer konuşma ise [Julie Pagano: It's Dangerous to Go Alone: Battling the Invisible Monsters in Tech - PyCon 2014 adıyla PyCon 2014](https://www.youtube.com/embed/1i8ylq4j_EY?si=nA1R0IJEaKRAA3sO)'de gerçekleştirilmiş. (Video diğer sitelerden yürütülmemesi için düzenlenmiş.)
 
-#### Eleştiri Kötü Değildir
+### Eleştiri Kötü Değildir
 
 Hatalar yapmak kadar kabullenmek ve yaptığımız hataya karşılık düzeltmek için eyleme geçmek de önemlidir. Egoyu kenara bırakmak sizin için bu kapıyı açar. Günümüzde kullandığımız yazılım araçlarının evrimi de genel olarak bu durum üzerine düzenlenmiştir.
 
@@ -143,7 +143,7 @@ Elastic Search Issues
 
 Elastic Search Pull Requests
 
-#### Başarısızlığı Kucaklamayı Öğrenmek
+### Başarısızlığı Kucaklamayı Öğrenmek
 
 Her zaman her durum yolunda gitmez. Başarısızlık durumu oluştuğunda ise yapılması gereken bazı adımlar vardır. Öncelikle başarısızlığı kabullenmek ve nedenlerini araştırmak gerekir. Aksi halde her zaman "Yapamıyorum" düşüncesini benimsemek, olağan akışımızı bozmakla kalmaz aynı zamanda bırakmamıza da sebep olabilir.
 
@@ -161,17 +161,17 @@ Yazıldığı kadar basit olmadığının bende farkındayım. Fakat örnek ald�
 <iframe src="https://www.youtube.com/embed/EeGpwC5zr4o" title="YouTube video player" allowfullscreen></iframe>
 </div>
 
-#### Pratik Anahtardır
+### Pratik Anahtardır
 
 Bloğun en başında belirttiğim gibi beceri elde etmek zordur. Çevremizde her zaman bizlerden daha iyi veya daha kötü olan insanlar olacaktır. Fakat bizlerin yapması gereken şey gelişmek ve öğrenmek için çaba sarf etmek, paylaşımcı olarak hareket etmek, hatalarımızdan ders çıkarmaktır.
 
 Mühendisliğim temeli problem çözmeye dayanır. Bu sebeple iş hayatında, gündelik hayatta karşılaşılan problemler karşısında karamsar olmamak, bunun bir adım olduğunu kabullenmek ve çözüm üretmek gerekir. Her üretilen çözüm, yapılan hata edinilen tecrübedir. Bir sürenin ardından teknik beceri adını verdiğimiz yetkinliğimiz oluşacaktır.
 
-#### Küçük Balık Olmak
+### Küçük Balık Olmak
 
 Gelişmenin bulunduğumuz çevre ile ilişkisi de gayet açıktır. Bir ekibin veya topluluğun içerisinde bulunmak önemlidir. Fakat bizlerden daha tecrübeli insanlar ile birlikte olmak, onların tecrübelerinden faydalanmak, onların yaptıklarını gözlemlemek ve onlardan öğrenmek gerekir. Bu sayede kendi gelişimimizi hızlandırabiliriz. Eğer su içerisinde en büyük balık sizseniz, büyümek için başka bir suya veya daha büyük balıklara ihtiyacınız vardır. Tecrübe edinmek her zaman kişisel bir çaba sonucu gerçekleşmez.
 
-### Sonuç
+## Sonuç
 
 Bu blog yazısı içerisine eklenebilecek daha nice konu başlığı bulunabilir. Fakat benim üzerinde durmak istediğim noktalar kendime bakarak gördüklerim bunlardı. Yazılım dünyasında birçok kişi tarafından takip edilen, örnek alınan kişilerin de hatalar yaptığını, başarısızlıklar yaşadığını ve bunları kabullendiğini bilmek gerekiyor. Unutmamalıyız temelde hepimiz insanız ve hata yapmak bizim doğamızda var.
 

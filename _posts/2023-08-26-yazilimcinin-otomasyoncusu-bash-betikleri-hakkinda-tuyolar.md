@@ -15,7 +15,7 @@ Bu yazıda, yakın zamanda öğrendiğim Bash'ın temel kavramlarına odaklanara
 
 Yakın zaman içerisinde kapsamlı olarak geliştirdiğim çeşitli betik dosyalarında yaşadığım ve genel olarak bilindiği taktirde başlangıç için zaman kazandıracak çeşitli tüyolar olmasını ümit ediyorum. Tabii ki, hatalarım olabilir. Fakat birlikte düzeltebiliriz. Her türlü soru, görüş veya düzeltme için bana mail gönderebilirsiniz. Keyifli okumalar! 🚀
 
-### Kısaca Bash Nedir?
+## Kısaca Bash Nedir?
 
 Bash (Bourne Again Shell), Linux/Unix tabanlı işletim sistemleri ve birçok dağıtımda varsayılan olarak yer alan kabuk yazılımlarından birisidir. Kullanıcının terminal ekranı üzerinden iletmiş olduğu komut/betik içeriklerini yorumlayarak çekirdek aracılığıyla komutların ve işlemlerin gerçekleştirmesini sağlayan bir kabuk programıdır.
 
@@ -25,7 +25,7 @@ Aynı zamanda betik dosyalarını çalıştırmak için de kullanılır, bu saye
 
 ![Shell Kernel Input](/assets/images/blogs/yazilimcinin_otomasyoncusu_bash_betikleri_hakkinda_tuyolar/shell-kernel.webp)
 
-### Hangi Amaçlar İçin Geliştirilmiştir?
+## Hangi Amaçlar İçin Geliştirilmiştir?
 
 Aslında, bu soruyu Bash'in ilk geliştirildiği dönemi düşünerek yanıtlamak daha doğru olacaktır. 1980'lerde Brian Fox tarafından başlatılan Bash projesi, o dönemin sınırlı işletim sistemlerinde temel işlemleri kolayca gerçekleştirebilmek için bir araç olarak geliştirildi. Bu dönemde işletim sistemleri günümüzdekine kıyasla daha sınırlıydı ve kullanıcı dostu arayüzlerden yoksundu. Daha çok temel işlemler ve akışlar üzerinden programlar, sistemler oluşturuluyordu. En basit işlemlerin bile çekirdek yardımıyla gerçekleştirilmesi dönemin şartları gereği şu ana göre oldukça zordu.
 
@@ -33,7 +33,7 @@ Bu sebeple kullanıcı dostu olan ve çeşitli hata durumlarını açıklayarak 
 
 Zamanla gelişmesinin ve işlevsel yetenekler kazanmasının ardından Bash birçok dağıtımın ve farklı işletim sisteminin varsayılanı olarak içerisinde yer aldı. Bu sayede ilerleyen yıllarda bizlerin işletim sisteminde yapılacak olan işlemleri otomatikleştirmemize kapı araladı. Bugün hâlâ işletim sistemlerinde yaygın olarak kullanılıyor.
 
-### Kabuk/Betik (Script) Dosyaları İçin Nelere Dikkat Edilmeli? Ne Tip Problemler İle Karşılaşılabilir?
+## Kabuk/Betik (Script) Dosyaları İçin Nelere Dikkat Edilmeli? Ne Tip Problemler İle Karşılaşılabilir?
 
 ![Shell Kernel Input](/assets/images/blogs/yazilimcinin_otomasyoncusu_bash_betikleri_hakkinda_tuyolar/warning.webp)
 [Kaynak: T.H. Chia / Unsplash](https://unsplash.com/photos/zkOg39koe80)
@@ -44,9 +44,9 @@ Ayrıca betik çağrıları genellikle diğer yazılım araçları üzerinden ge
 
 Şimdi, hangi tür sorunlarla karşılaşabileceğimize ve nelere dikkat etmemiz gerektiğine yakından bakalım.
 
-### Nelere Dikkat Edilmeli?
+## Nelere Dikkat Edilmeli?
 
-#### 1. Sözdizimi Hataları ve Hata Ayıklama
+### 1. Sözdizimi Hataları ve Hata Ayıklama
 
 Bash kodları yazarken doğru sözdizimini kullanmak oldukça önemlidir. Eksik veya yanlış tırnak işaretleri, parantezler veya operatörleri kolay bir biçimde fark edemeyeceğiniz hatalara neden olabilir.
 
@@ -54,7 +54,7 @@ Ayrıca, hata ayıklama (debugging) mümkün olmadığı için yazdığınız be
 
 Buradaki blog yazısı içerisinde kapsamlı olarak tüm sözdizimi hatalarını ele almak pek mümkün değil. Fakat karşılaşılabilecek genel hataları temel örnekler ile açıklamaya çalışacağım.
 
-##### Karşılaştırma ve if ifadelerinde boşluk bulunması gerekliliği;
+#### Karşılaştırma ve if ifadelerinde boşluk bulunması gerekliliği;
 
 Bash'ta if ifadeleri, döngüler, koşullu ifadeler gibi yapılar karşılaştırma operatörleri kullanılarak oluşturulur. Bu ifadeleri oluştururken, operatörlerin ve değişkenlerin arasında boşluk bırakmak önemlidir. Aksi taktirde, beklenmedik sonuçlar elde edebilirsiniz. Bu tip hatalar genellikle kolay bulunabilen terminal ekranından hata dönüşleriyle anlayabileceğiniz hatalardır. Bu konu için birkaç örnek ve tüyo vermek gerekirse şu şekilde açıklayabiliriz.
 
@@ -78,7 +78,7 @@ Bu bilgiler ışığında verilmiş olan basit örneğimizi düzenlersek aşağ�
 
 Boşluk hataları düzeltilmiş yazım örneği.
 
-##### Atama yaparken boşluk kullanmamak;
+#### Atama yaparken boşluk kullanmamak;
 
 Yukarıdaki maddeden sonra biraz kafa karıştırdığını biliyorum fakat betik içerisinde yer alan değişkenlerinize atama yaparken boşluk kullanmamalısınız. Örneğin dosya yollarını belirli parametrelere göre değiştirdiğiniz bir betiğiniz varsa ve atamayı yanlış yaparsanız, hatayı bulmanız oldukça uzun sürebilir. Basit ama uğraştırıcı bir problem. Bu maddenin ek olarak tüyoları 3. kısımda yer alıyor.
 
@@ -92,7 +92,7 @@ Bu tip hatayı terminal ekranından görmek kolay fakat başka bir kod parçaç�
 
 Boşluk bırakılmadan ve spesifik operatörlerle yapılmış doğru atama örneği.
 
-##### Çift tırnak ve tek tırnak kullanımının temel farkları;
+#### Çift tırnak ve tek tırnak kullanımının temel farkları;
 
 Dalgınlık ile yapılabilecek hatalardan birisidir. Bu tip durumlarda cift tırnak içerisindeki değişken değerlerinin koruyarak yazdırır fakat tek tırnak kullanımı için bu durum geçerli değildir. Ayrıca çift tırnak kaçış karakterlerini desteklerken "\n vb.", tek tırnak desteklemez.
 
@@ -100,7 +100,7 @@ Dalgınlık ile yapılabilecek hatalardan birisidir. Bu tip durumlarda cift tır
 
 Çift tırnak ve tek tırnak farklarının gösterilmesi için değişkenlerin echo ile cümle içerisinde yazılması.
 
-#### 2. Değişkenlerin Doğru Kullanımı
+### 2. Değişkenlerin Doğru Kullanımı
 
 Tanımlanmamış veya yanlış kullanılan değişkenler, hatalara yol açabilir. Ancak Bash betiklerinde daha vurucu hatalar mevcuttur. Ne demek istiyorsun derseniz. Şu şekilde açıklayabilirim;
 
@@ -152,7 +152,7 @@ Dışarıdan alınan parametreler kontrol edilerek değişkenlere atanmış doğ
 
 Fonksiyonlarınızda parametre değerleri geçtiğinizde değişkenleri parametre olarak tanımlayarak kullanmak isterseniz mutlaka fonksiyon içerisinde $1, $2 gibi değişkenleriniz için bir lokal değişken oluşturarak atayın. Yukarıdaki görselde yer alan "result" değişkenini baz alabilirsiniz.
 
-#### 3. Dosya ve Klasör Yollarının İşlenmesi
+### 3. Dosya ve Klasör Yollarının İşlenmesi
 
 Dosya ve klasör yollarını işlerken, özellikle boşluklar veya özel karakterler içeren yolları ele alırken dikkat etmelisiniz. Doğru bir şekilde alıntı yapmak veya kaçış karakterleri kullanmak, bu tür sorunları önleyebilir.
 
@@ -168,7 +168,7 @@ Yukarıdaki örneğin yanı sıra özel karakter içeren "&" gibi karakterler i�
 
 Dosya yollarınızı tanımlarken ve kullanırken "/" ve "\" karakterleri gibi noktalarıda global olarak tanımlarken ve kullanırken dikkat etmeniz sizlere ek olarak avantaj sağlayacaktır.
 
-#### 4. Hata Yönetimi ve Geri Dönüş Değerleri
+### 4. Hata Yönetimi ve Geri Dönüş Değerleri
 
 Bash betiklerinde hata yönetimi oldukça önemlidir. Komutlar başarısız olduğunda veya beklenmedik durumlar ortaya çıktığında nasıl tepki verileceğini belirlemek gerekir. Ayrıca, komutların geri dönüş değerlerini doğru bir şekilde kontrol etmek ve buna göre işlem yapmak, betiklerinizin güvenilirliğini artırabilir.
 
@@ -182,29 +182,29 @@ Log yazılması için örnek.
 
 Burada yer alan temel bir örnek olmasıyla birlikte bir log dosyası belirterek loglarınızı bir dosyaya "cat" komutu yardımıyla yazdırabilir. Ayrıca log seviyeleri ve hata dönüşleri için özel dönüşler tanımlayarak, log fonksiyonunuza ek parametreler geçerek anlaşılabilirliği arttırabilirsiniz. Örneğin logun tetiklendiği satır numarası veya fonksiyon ismi gibi.
 
-#### 5. Güvenlik ve Zararlı Komutlar
+### 5. Güvenlik ve Zararlı Komutlar
 
 Kabuk betiklerini yazarken güvenlik hususunu göz ardı etmemek son derece önemlidir. Kötü niyetli kişilerin, zarar verici komutlar veya enjeksiyon saldırıları aracılığıyla sisteminize zarar verebileceği gerçeğini göz önünde bulundurarak, gerekli tüm önlemleri almanız gerekmektedir. Bu tür saldırıları önlemek için kullanıcı girdilerini titizlikle denetlemeli veya kaçış karakterlerini doğru bir şekilde kullanmalısınız.
 
 Önemli bir diğer nokta betik dosyalarının işlevlerine bağlı olarak değişebilecek olan bu durumun, spesifik örneklerle daha iyi anlaşılabilir olduğudur. Bununla birlikte, betik dosyaları .exe gibi derlenmiş dosyalara nazaran daha okunabilir olduğu için hangi dizinde ve hangi yetkilerle çalıştırıldığınızın bilincinde olmalısınız. Özellikle dosya silme gibi işlemleri gerçekleştirirken, etki alanınız altındaki dosyaları dikkatlice değerlendirmeniz gerekmektedir.
 
-#### 6. Taşınabilirlik ve İşletim Sistemi Farklılıkları
+### 6. Taşınabilirlik ve İşletim Sistemi Farklılıkları
 
 Bash betiklerinizi yazarken, işletim sistemi farklılıklarını ve taşınabilirliği göz önünde bulundurmalısınız. Komutlar veya parametreler, farklı işletim sistemlerinde farklı sonuçlar verebilir. Bu nedenle, betiklerinizi mümkün olduğunca taşınabilir ve uyumlu hale getirmeye çalışmalısınız.
 
 Bu madde için yukarıda birkaç noktaya değindik. (Örn; "function" anahtar kelimesi) Fakat kısaca üstünden geçmek gerekirse kullanımı kaldırılmış veya çeşitli dağıtımlar arasında farklılık gösteren komutları kullanmamak, dosya yolları gibi konularda farklılıklar olabileceğini göz önünde bulundurmak ve değişkenlerin doğru şekilde tanımlanması ele almalısınız.
 
-#### 7. Yorumlar ve Belgeleme
+### 7. Yorumlar ve Belgeleme
 
 Tüm yazılımlarda olduğu gibi burada da geliştirdiğiniz betiğin sizden sonra da kullanılacağını göz önünde bulundurmalısınız. Yapmak istediğiniz ve işletim sistemi özelinde bulunan geliştirmelerinizi "#" karakteriyle başlayan yorum satırları le açıklamayı unutmayın. Özellikle işletim sisteminde çeşitli test girdilerini parçalamak için regex kullanımı oldukça yaygındır. Fakat bir regex komutunu ilk seferde anlamak genellikle güç bir durumdur. Yorum satırlarınız ile bu durumu değiştirebilirsiniz.
 
-#### 8. Veri Kaybı
+### 8. Veri Kaybı
 
 İşletim sistemi ve geliştirdiğiniz sistem özelinde gerçekleştirdiğiniz işlemler içerisinde büyük hacimli dosya işlemleri bulunabilir. (Database işlemleri, yedek alma). Bu gibi durumlarda işletim sistemi üzerinde gerçekleştirdiğiniz `rm`, `mv` gibi komutlar için dosya yollarını mutlaka kontrol edin. Betiğinizi parça parça dışarıda çeşitli şartlar altında çalıştırarak birleştirin. Bu sayede hata yapma ihtimaliniz azalacaktır.
 
 Dosyalarınız işlemlerden sonra işletim sistemi tarafından `sync` komutuyla senkronize edilmesini bekleyin. Bu şekilde kopyaladığınız/taşıdığınız dosyalar üzerinde işlem yapmak isterseniz. Sağlıklı bir biçimde gerçekleştirebilirsiniz. Ayrıca 3. madde olan "Dosya ve Klasör Yollarının İşlenmesi"nde anlatılanları mutlaka ön planda tutun.
 
-### Peki! Yazdığım Bir Kabuk/Betik(Script)'i Nasıl Kontrol Edebilirim?
+## Peki! Yazdığım Bir Kabuk/Betik(Script)'i Nasıl Kontrol Edebilirim?
 
 Yazmış olduğumuz betik dosyalarının kontrolü için kullanabilir birçok eklenti ve yazılım mevcut. Fakat benim şu an bilgim olan ve aktif olarak kullandığım, çeşitli dağıtımlar için paket olarak indirilebilen ve kullanılabilen [ShellCheck](https://www.shellcheck.net/) olduğundan dolayı, örneklerimi ShellCheck üzerinden vereceğim. Bu arada incelemek istersen projenin [Github](https://github.com/koalaman/shellcheck) adresi de burada!
 
@@ -226,7 +226,7 @@ Betik dosyasınızı kontrol etmenizin ardından çeşitli seviyelerde uyarı ve
 
 ShellCheck kullanımı size bir IDE'de olduğu gibi destek maalesef sağlayamaz. O yüzden başta örneklendirdiğimiz tüyolar yardımıyla shellCheck öncesinde mutlaka yazdığınız betik dosyasını gözden geçirin, düzenlemelerinizi yaparak emin olun. Ayrıca mantıksal hataları tam olarak anlamak için işlem dönüşlerini ve hata mesajlarını loglamak sizlere büyük yardım sağlayacaktır. IDE ortamında bulunduğu gibi bir debug ortamı bulunmadığı için değişkenlerin takibi ve kontrolü betik büyüdükçe olabildiğince zor hale gelebiliyor.
 
-### Sonuç
+## Sonuç
 
 Sonuç olarak, Bash'ın gücünü keşfetmek ve kabuk/betik dosyalarını kullanarak süreçleri otomatikleştirmek, yazılım geliştirme alanında büyük bir avantaj sağlayabilir. Bu yazıda ele aldığımız tüyolar ve bilgiler, Bash'ın temel kavramlarını anlamak, geliştirme sırasında karşılaşılabilecek sorunları minimize etmek ve daha güvenli kodlar oluşturmak için yol gösterebilir. ShellCheck gibi araçları kullanarak betik dosyalarınızı denetlemek, hataları erkenden tespit etmenize yardımcı olabilir.
 
@@ -234,7 +234,7 @@ Unutmayın ki, Bash aracılığıyla betik dosyaları geliştirmek ve süreçler
 
 Bu blog yazısı için anlatabileceklerim bu kadar, keyifle süreçleri otomatize edecek betikler yazman ümidiyle. Umarım faydalı olmuştur. Kendinize iyi bakın! 🚀
 
-### Kaynakça
+## Kaynakça
 
 - [What is Bash? / Opensource.com](https://opensource.com/resources/what-bash)
 - [What Is The Bash/Shell? / GNU.org](https://www.gnu.org/software/bash/manual/html_node/Introduction.html)
