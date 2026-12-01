@@ -72,6 +72,7 @@ kagancansit.github.io/
 ├── index.html                # Homepage
 ├── blog.html                 # Paginated blog archive (/blog/)
 ├── 404.html                  # Error page
+├── favicon.ico, favicon.svg, apple-touch-icon.png   # Site icons (16x16 pixel art)
 ├── robots.txt                # Search engine directives
 ├── Gemfile                   # Ruby dependencies
 └── README.md

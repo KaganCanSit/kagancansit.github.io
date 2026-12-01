@@ -15,7 +15,12 @@
 
 <link rel="preload" href="{{ '/assets/fonts/inter-latin-400-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ '/assets/css/base-site.css' | relative_url }}">
-<link rel="icon" href="{{ '/assets/images/base_site_images/icon.webp' | relative_url }}" type="image/webp">
+<!-- Icons (16x16 pixel-art "KCS"): favicon.ico for browsers that need it,
+     the SVG for the rest (sizes="32x32" makes Chrome prefer the SVG), and
+     the 180px PNG for iOS home screens. -->
+<link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="32x32">
+<link rel="icon" href="{{ '/favicon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{ '/apple-touch-icon.png' | relative_url }}">
 
 <!-- Title, description, author, canonical URL, Open Graph, X card, JSON-LD -->
 {% seo %}
