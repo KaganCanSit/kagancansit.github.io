@@ -132,12 +132,6 @@ Post content here...
 
 The header `image` should be 1368×768 px (WebP): blog cards and the post page reserve space for that size before the image loads.
 
-Also add an 800 px wide copy next to it, named `header_image-800.webp`. Blog cards are shown at about 360 px, so browsers load this smaller file instead of the full image. Without the copy the card still works and simply uses the full image. For example, with ImageMagick:
-
-```bash
-magick header_image.webp -resize 800x -quality 80 header_image-800.webp
-```
-
 Use `##` for the top-level headings inside a post: the post title is the page's only `h1`.
 
 To embed a video, use the `video-embed` wrapper (inline `style` attributes are blocked by the security policy):
@@ -157,7 +151,6 @@ _posts/YYYY-MM-DD-post-slug.md
 - Menu links: `_data/navigation.yml`
 - Homepage lists (experience, education, tools, contributions): `_data/*.yml`
 - Colors, fonts and sizes: the variables at the top of `assets/css/base-site.scss`
-- Share preview image (LinkedIn, X, ...) for pages without their own image: `assets/images/base_site_images/og-card.jpg` (1200×630), set in `_config.yml` under `defaults`; posts use their header image
 
 ### Content Security Policy
 `_includes/head.html` contains a Content-Security-Policy meta tag (GitHub Pages cannot set HTTP headers). It allows only this site plus Google Analytics, the GitHub Sponsors button and YouTube embeds. Anything else is blocked by the browser **without a visible error**: the reason appears only in the developer console.

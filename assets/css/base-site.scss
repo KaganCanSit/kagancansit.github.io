@@ -966,8 +966,9 @@ body.sidebar-open {
     padding-block: 4rem 6rem;
 }
 
-/* /blog/ introduction: a short scope sentence above the cards */
+/* /blog/ introduction: a short text above the cards */
 .blog-intro .lead {
+    max-width: 44rem;
     margin-bottom: 0;
 }
 

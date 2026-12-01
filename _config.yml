@@ -46,9 +46,6 @@ defaults:
       path: ""
     values:
       layout: "default"
-      # Share preview (og:image / X card) for pages without their own image.
-      # Posts override it with the `image` in their front matter.
-      image: "/assets/images/base_site_images/og-card.jpg"
 
 plugins:
   - jekyll-seo-tag
