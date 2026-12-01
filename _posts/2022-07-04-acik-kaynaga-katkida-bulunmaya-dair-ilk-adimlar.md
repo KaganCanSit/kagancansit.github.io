@@ -11,7 +11,7 @@ Merhabalar, bir öğrenci ve mühendis adayı olarak açık kaynak yazılım ve 
 
 Yeni yeni adımlar attığım bu süreçte elbette hatalarım ve eksiklerim olabilir. Buradaki amacım, bilgi ve tecrübe sahibi kişilerden geri bildirim almak ve bu geri bildirimler doğrultusunda bakış açımı geliştirerek daha verimli bir öğrenme ve gelişim süreci geçirmek. Bu nedenle soru, öneri ve düşüncelerinizi benimle paylaşmaktan lütfen çekinmeyin.
 
-### Açık Kaynak Nedir?
+## Açık Kaynak Nedir?
 
 Açık kaynak yazılım, kaynak kodu belirli bir lisans kapsamında herkes tarafından görüntülenebilen, incelenebilen, değiştirilebilen ve yeniden dağıtılabilen yazılımları ifade eder. Bu projeler genellikle GitHub, GitLab veya benzeri platformlar üzerinden geliştiricilerin katkılarına ve geri bildirimlerine açık şekilde yürütülür. Elbette kullanılan lisansa bağlı olarak projenin yönetim modeli ve katkı süreçleri farklılık gösterebilir.
 
@@ -19,33 +19,33 @@ Açık kaynak yazılım, kaynak kodu belirli bir lisans kapsamında herkes taraf
 
 ![Elinde Soru İşareti Tutan Bir Kadın Figürün Illustrasyon Çizimi](/assets/images/blogs/acik_kaynaga_katkida_bulunmak/01.AcikKaynagaKatki.webp)
 
-### Peki, Açık Kaynağa Neden Katkıda Bulunmalıyım?
+## Peki, Açık Kaynağa Neden Katkıda Bulunmalıyım?
 
 Kısa cevapla başlayalım: Çünkü bir geliştiricisiniz. Bilgi edinmek, kendinizi geliştirmek ve proje yönetimi konusunda deneyim kazanmak için farklı bilgi kaynaklarına ve insanlara ulaşabilmelisiniz. Açık kaynağa katkıda bulunmak ise hem bu becerileri geliştirmenize hem de toplulukların bir parçası olmanıza yardımcı olabilir. Bunun doğal bir sonucu olarak da profesyonel çevrenizi (network) genişletme fırsatı yakalarsınız.
 
 Açık kaynağa katkıda bulunmanın faydaları yalnızca iş hayatıyla sınırlı değildir. Kişisel gelişiminiz ve sosyal ilişkileriniz için de önemli katkılar sağlayabilirsiniz. Açık kaynak; farklı ülkelerden insanlarla iletişim kurmayı, ortak bir amaç etrafında çalışmayı ve farklı bakış açıları kazanmayı da beraberinde getirir. Bu nedenle konuya yalnızca teknik açıdan yaklaşmamak gerekir.
 
-### Kod ve Proje Analizinde Yetkinlik
+## Kod ve Proje Analizinde Yetkinlik
 
 Açık kaynak olarak geliştirilen projelerde yer almak, farklı deneyim seviyelerine sahip geliştiricilerin bakış açısından proje analizinin nasıl yapıldığını ve kapsamın nasıl belirlendiğini görmenizi sağlar. Performans, güvenilirlik ve sürdürülebilirlik gibi konuların nasıl ele alındığını doğrudan inceleme fırsatı bulabilirsiniz. Bu süreçte, sizden daha deneyimli geliştiricilerin gönderilen kodları nasıl değerlendirdiğini, hangi tasarım kararlarını aldığını ve bu kararların arkasındaki gerekçeleri gözlemleyebilirsiniz.
 
-### Güvenilirlik ve Kullanılabilirlik
+## Güvenilirlik ve Kullanılabilirlik
 
 Yazılım geliştirirken çoğumuz farklı kütüphanelerden, araçlardan ve açık kaynak projelerden yararlanıyoruz. Kullandığınız bir projede hata tespit ettiğinizde bunu raporlayabilir, dilerseniz düzeltilmesine katkıda bulunabilirsiniz. Benzer şekilde ihtiyaç duyduğunuz yeni özellikleri önerebilir veya geliştirilmesine katkı sağlayabilirsiniz. Bu sayede yalnızca kullandığınız projelerin gelişimine katkıda bulunmakla kalmaz, kendi geliştirme ortamınızı da dolaylı olarak iyileştirmiş olursunuz.
 
 Bunun yanında, günlük hayatta kullandığınız açık kaynak yazılımların nasıl geliştirildiğini, hangi teknolojileri kullandığını ve geliştirme sürecinin nasıl yürütüldüğünü inceleyebilirsiniz. Kaynak kodunun herkese açık olması, yazılımın güvenilirliğini değerlendirebilmenize ve isterseniz geliştirilmesine katkıda bulunmanıza da olanak tanır. Bunun en bilinen örneklerinden biri [Linux](https://github.com/torvalds/linux) çekirdeğidir.
 
-### Pratik Alışkanlığı
+## Pratik Alışkanlığı
 
 Bu duruma ilk araştırmalarımı yaparken gerçekten çok şaşırmıştım. Açık kaynak geliştiricileri, topluluk kültürünün de etkisiyle küçük katkılar olsa bile istikrarlı bir şekilde katkıda bulunmaya devam ediyor. Mülakatlara hazırlanırken HackerRank, CodeWars gibi platformlarda düzenli olarak algoritma soruları çözmeye benzetebilirsiniz.
 
 Projeye gönderilen kodları sürekli olarak inceliyor, projeyi yönetiyor, dokümantasyon ve kullanım süreçleriyle ilgili kararlar alıyorlar. Bu düzenli pratik ise zamanla problem çözme becerilerini önemli ölçüde geliştiriyor.
 
-### Kültürel Öğrenim ve Topluluk İlişkisi
+## Kültürel Öğrenim ve Topluluk İlişkisi
 
 Yazılımlar günümüzde dünyanın dört bir yanında milyonlarca insan tarafından kullanılıyor. Bu kullanıcıların yanı sıra, dünyanın farklı bölgelerinde yaşayan geliştiriciler de ortak araçlara ve çözümlere ihtiyaç duyuyor. Bu durum size Çin'den Amerika'ya kadar birçok farklı kültürden insanla tanışma ve farklı kültürler hakkında bilgi edinme fırsatı sağlıyor. Bunun yanında, GitHub üzerinde hem yazılım geliştirme becerilerini hem de yabancı dilini bu süreç sayesinde geliştiren birçok geliştiriciyi görmek mümkün.
 
-### Sizden Tecrübeli Geliştiricilerle Vakit Geçirme ve Mentor Edinme Fırsatı
+## Sizden Tecrübeli Geliştiricilerle Vakit Geçirme ve Mentor Edinme Fırsatı
 
 Açık kaynak projeleri kapsamlı ekipler veya topluluklar tarafından yönetilse de, projenin yönünü belirleyen, temel yapıları inşa eden ve gelişimini yönlendiren deneyimli geliştiriciler mutlaka olacaktır. Bu kişiler, farkında olmadan sizin için birer mentor görevi üstlenebilir. Onlardan aldığınız geri bildirimler sayesinde hem teknik bilginizi hem de bakış açınızı geliştirebilirsiniz.
 
@@ -53,7 +53,7 @@ Bu durum için kendimden örnek vermek istiyorum. İlk kez katkıda bulunmak ist
 
 ![GitHub'da Yer Alan Comment İçeriklerinin Ekran Alıntısı](/assets/images/blogs/acik_kaynaga_katkida_bulunmak/02.AcikKaynagaKatki.webp)
 
-### Profesyonel Çevre (Network)
+## Profesyonel Çevre (Network)
 
 Yazdığınız kodların kalitesi ve analiz yeteneğiniz geliştikçe farklı projelerde iz bırakmaya başlayabilirsiniz. Zamanla yaptığınız katkılar, özellikle iş değişikliği veya yeni fırsatlar değerlendirirken sizin için güçlü bir referans niteliği taşıyabilir. Elbette bunun uzun vadeli bir kazanım olduğunu unutmamak gerekir.
 
@@ -61,17 +61,17 @@ Yazdığınız kodların kalitesi ve analiz yeteneğiniz geliştikçe farklı pr
 
 ![Microsoft Dokümanlarına Katkı Sağlayanların Bulunduğu Listenin Ekran Alıntısı](/assets/images/blogs/acik_kaynaga_katkida_bulunmak/03.AcikKaynagaKatki.webp)
 
-### Motivasyon ve İstek
+## Motivasyon ve İstek
 
 Bir topluluğun parçası olmak, motivasyonunuzu korumanıza ve gelişiminizi sürdürebilmenize yardımcı olur. Farklı bakış açılarıyla karşılaşmak, deneyimlerinizi paylaşmak ve başkalarına yol gösterebilmek hem kişisel hem de teknik gelişiminizi destekler. Bunun doğal bir sonucu olarak çalışma motivasyonunuz ve üretkenliğiniz de zamanla artacaktır.
 
-### Yeni İnsanlarla Tanışmak
+## Yeni İnsanlarla Tanışmak
 
 İlerleyen süreçte geliştirmek istediğiniz bir proje için farklı insanlardan fikir alabilir, birlikte çalışma fırsatı yakalayabilirsiniz. Yazılım, birçok farklı uzmanlık alanını bir araya getirir. Bu sayede farklı deneyimlere sahip kişiler, sizin gözden kaçırdığınız noktaları fark edebilir ve projenize değerli katkılar sunabilir.
 
 Belki de tüm bunların yanında, birlikte keyifli vakit geçireceğiniz bir oyun ekibi bile kurabilirsiniz. 😅
 
-### Ekip Yönetimi, İletişim
+## Ekip Yönetimi, İletişim
 
 Kapsamlı yazılım projelerini tek başına geliştirmek çoğu zaman zordur. Ayrıca her konuda aynı seviyede uzmanlaşmak da mümkün değildir. Bu nedenle yazılım geliştirme süreci (özellikle büyük projelerde) güçlü bir ekip çalışmasını ve etkili iletişimi gerektirir. Açık kaynak projeleri ise farklı geliştiricilerle birlikte çalışarak bu becerileri doğal bir şekilde geliştirmenize yardımcı olur.
 
@@ -86,7 +86,7 @@ Kapsamlı yazılım projelerini tek başına geliştirmek çoğu zaman zordur. A
 
 Bu kısımda bahsetmiş olduğum bu maddeleri daha kapsamlı olarak buradaki [doküman](https://opensource.guide/tr/how-to-contribute/) içerisinde bulabilirsiniz.
 
-### Katkı Sağlayabileceğiniz Bir Proje Bulmak
+## Katkı Sağlayabileceğiniz Bir Proje Bulmak
 
 Açıkçası bu madde biraz kendinize zaman tanımanız gereken bir süreç. Kendi adıma henüz yeni başlamış olsam bile küçük kod değişiklikleri ve dokümantasyon için yardımcı olmaya çalışıyorum.
 
@@ -94,7 +94,7 @@ Belirtmek isterim ki yalnızca kod yazarak katkıda bulunmak zorunda değilsiniz
 
 Bu konuda Erhan Yakut ve Uğur Mumcuoğlu'nun hazırladığı ["Açık Kaynak Projeleri Yönetmek ve Katkı Sağlamak"](https://www.youtube.com/watch?v=lYJKqF2uwdA) başlıklı videoyu izlemenizi tavsiye ederim. Videoda da bahsedilen "good first issue" etiketi, açık kaynağa yeni başlayan geliştiricilerin katkıda bulunabilmesi için uygun görülen görevleri işaretlemek amacıyla kullanılır. Projelerin _issues_ bölümünde bu etikete sahip görevleri inceleyerek ilk katkınızı yapmaya başlayabilirsiniz.
 
-### Açık Kaynak Bir Projeye Katkıda Bulunmak
+## Açık Kaynak Bir Projeye Katkıda Bulunmak
 
 Yukarıda maddeler ışığında kendinize katkı sağlayabildiğiniz bir proje buldunuz. Şimdi bu katkıyı doğru bir biçimde sağlamak ve basit bir şekilde incelenmesi için proje sahibine Pull Request (PR) ile iletmeliyiz. Bu kısıma başlamadan önce [burada](https://www.yakuter.com/pull-request-kulturu/) bulunan Erhan Yakut'a ait içeriği okumanız büyük katkı sağlayacaktır.
 
@@ -133,7 +133,7 @@ Açık kaynak dünyasında hâlâ öğrenmeye devam eden biri olarak bu süreçt
 
 **Sağlıcakla kalın…**
 
-### Kaynakça
+## Kaynakça
 
 - [Açık Kaynak Rehberleri / Open Source Guides](https://opensource.guide/tr/)
 - [Açık Kaynağa Nasıl Katkıda Bulunulur / Open Source Guides](https://opensource.guide/tr/how-to-contribute/)

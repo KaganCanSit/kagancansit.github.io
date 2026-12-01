@@ -7,36 +7,20 @@ pagination:
 ---
 
 <section class="container blog-page">
-  <header class="blog-intro split">
-    <div>
-      <p class="eyebrow">Blog &middot; {{ site.posts.size }} posts</p>
-      <h1>Blog</h1>
-      <p class="lead">
-        Life is a journey, sometimes surrounded by challenging obstacles, sometimes with peaceful and serene paths.
-      </p>
-    </div>
-    <div class="blog-intro__text">
-      <p>
-        The conditions, the equipment we take with us and the experiences we accumulate along the way are different
-        for each of us. Yet every step, every turn leads us to new discoveries. Sometimes our paths cross; we share
-        our experiences, have a cup of tea together and chat.
-      </p>
-      <p>
-        On this page you will find small notes from my own journey. They contain my mistakes, moments of learning
-        and endless discoveries. There are many roads ahead of me that I have yet to complete and explore, but
-        looking at the maps of the roads I have crossed and trying to make sense of them is also part of this
-        adventure.
-      </p>
-      <p>
-        I hope you find something inspiring or useful for your own discoveries...
-      </p>
-    </div>
+  <header class="blog-intro">
+    <p class="eyebrow">Blog &middot; {{ site.posts.size }} posts</p>
+    <h1>Blog</h1>
+    <p class="section-intro">
+      Life is a journey: sometimes through challenging obstacles, sometimes along peaceful paths.
+      These are small notes from mine, with its mistakes, moments of learning and discoveries,
+      shared in the hope that some of them help you on yours.
+    </p>
   </header>
 
   <div class="post-grid">
     {% for post in paginator.posts %}
     {% comment %} The first card is visible on load, so its image is not lazy-loaded. {% endcomment %}
-    {% include blog-card.html post=post eager=forloop.first %}
+    {% include blog-card.html post=post eager=forloop.first heading="h2" %}
     {% endfor %}
   </div>
 

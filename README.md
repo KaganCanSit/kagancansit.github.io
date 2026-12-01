@@ -68,7 +68,7 @@ kagancansit.github.io/
 │   ├── css/                  # Stylesheets (Sass)
 │   ├── fonts/                # Self-hosted WOFF2 fonts + licenses
 │   ├── js/                   # Theme (theme-init.js), menu (site.js), analytics
-│   └── images/               # Media files (WebP)
+│   └── images/               # Media files (WebP); site icons in base_site_images/
 ├── index.html                # Homepage
 ├── blog.html                 # Paginated blog archive (/blog/)
 ├── 404.html                  # Error page
@@ -131,6 +131,8 @@ Post content here...
 ```
 
 The header `image` should be 1368×768 px (WebP): blog cards and the post page reserve space for that size before the image loads.
+
+Use `##` for the top-level headings inside a post: the post title is the page's only `h1`.
 
 To embed a video, use the `video-embed` wrapper (inline `style` attributes are blocked by the security policy):
 
