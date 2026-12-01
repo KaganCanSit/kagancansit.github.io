@@ -68,11 +68,10 @@ kagancansit.github.io/
 │   ├── css/                  # Stylesheets (Sass)
 │   ├── fonts/                # Self-hosted WOFF2 fonts + licenses
 │   ├── js/                   # Theme (theme-init.js), menu (site.js), analytics
-│   └── images/               # Media files (WebP)
+│   └── images/               # Media files (WebP); site icons in base_site_images/
 ├── index.html                # Homepage
 ├── blog.html                 # Paginated blog archive (/blog/)
 ├── 404.html                  # Error page
-├── favicon.ico, favicon.svg, apple-touch-icon.png   # Site icons (16x16 pixel art)
 ├── robots.txt                # Search engine directives
 ├── Gemfile                   # Ruby dependencies
 └── README.md

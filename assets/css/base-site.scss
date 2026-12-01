@@ -966,9 +966,8 @@ body.sidebar-open {
     padding-block: 4rem 6rem;
 }
 
-/* /blog/ introduction: a short text above the cards */
-.blog-intro .lead {
-    max-width: 44rem;
+/* /blog/ introduction: same body-size text as the homepage section intros */
+.blog-intro .section-intro {
     margin-bottom: 0;
 }
 
