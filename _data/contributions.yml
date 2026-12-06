@@ -35,7 +35,7 @@
 
 - name: "siber-guvenlik-sss"
   repo: "LuNiZz/siber-guvenlik-sss"
-  state: "closed"
+  state: "merged"
   description: >-
     Turkish cybersecurity FAQ resource providing career guidance and learning
     pathways for Turkish-speaking security professionals and students.
